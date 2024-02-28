@@ -1,5 +1,3 @@
-# Policies
-
 ### The acceptable methods for users to request help
 
 * Users can request assistance through our ticketing system 
