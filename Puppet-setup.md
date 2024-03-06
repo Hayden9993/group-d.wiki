@@ -27,17 +27,7 @@ sudo apt-get install puppetserver
 sudo systemctl start puppetserver
 export PATH=/opt/puppetlabs/bin:$PATH
 ```
-
-# Installing puppet agent
-
-```
-wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-sudo dpkg -i puppet6-release-bionic.deb
-sudo apt update
-
-sudo apt-get install puppet-agent
-```
-
+ 
 # Puppet config setup
 *puppet.conf is found at ```/etc/puppetlabs/puppet```*
  
@@ -52,4 +42,30 @@ codedir = /etc/puppetlabs/code
 [main]
 certname = mgmt-d.foo.org.nz
 ```
+ 
+# Create site.pp
+```
+cd /etc/puppet
+sudo mkdir code
+cd code
+sudo mkdir environments
+cd environments
+sudo mkdir production
+cd production
+sudo mkdir manifests
+cd manifests
+sudo touch site.pp
+```
+ 
+# Installing puppet agent
+
+```
+wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+sudo dpkg -i puppet6-release-bionic.deb
+sudo apt update
+
+sudo apt-get install puppet-agent
+```
+
+
 
