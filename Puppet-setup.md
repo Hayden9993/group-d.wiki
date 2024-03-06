@@ -24,6 +24,7 @@ sudo dpkg -i puppet6-release-bionic.deb
 sudo apt update
 
 sudo apt-get install puppetserver
+sudo systemctl start puppetserver
 export PATH=/opt/puppetlabs/bin:$PATH
 ```
 
