@@ -19,7 +19,7 @@
 *Make sure before installing that no other versions of puppet exist on the machine*
 
 ```
-wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+sudo wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
 sudo dpkg -i puppet6-release-bionic.deb
 sudo apt update
 
