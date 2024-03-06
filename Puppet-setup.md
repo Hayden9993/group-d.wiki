@@ -31,3 +31,19 @@ sudo apt update
 
 sudo apt-get install puppet-agent
 ```
+
+# Puppet config setup
+**puppet.conf is found at ```/etc/puppetlabs/puppet```**
+ 
+```
+[server]
+vardir = /opt/puppetlabs/server/data/puppetserver
+logdir = /var/log/puppetlabs/puppetserver
+rundir = /var/run/puppetlabs/puppetserver
+pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
+codedir = /etc/puppetlabs/code
+
+[main]
+certname = mgmt-d.foo.org.nz
+```
+
