@@ -12,7 +12,7 @@
  
 ---
  
-# Installing puppet master
+# Installing puppetserver
 
 ```
 wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
@@ -20,6 +20,7 @@ sudo dpkg -i puppet6-release-bionic.deb
 sudo apt update
 
 sudo apt-get install puppetserver
+export PATH=/opt/puppetlabs/bin:$PATH
 ```
 
 # Installing puppet agent
