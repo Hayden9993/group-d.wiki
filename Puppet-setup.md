@@ -3,7 +3,9 @@
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/a8ba28ad-ecab-4cfa-a6a9-491b0aac66c3)
  
 ### Modified hosts file pointing to the puppetmaster mgmt-d
-
+ 
+*hosts and hostname files found at /etc*
+ 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/9d2374bf-6a9c-474a-b2a0-74f4018b5e5d)
 
 ### Modified hostname file on db (same on mgmt with mgmt-d)
