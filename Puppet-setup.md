@@ -28,7 +28,27 @@ sudo systemctl start puppetserver
 export PATH=/opt/puppetlabs/bin:$PATH
 ```
  
-# Puppet config setup
+# Puppet-server config setup
+*puppet.conf is found at ```/etc/puppetlabs/puppet/puppet.conf```*
+ 
+```
+[main]
+certname = mgmt-d.foo.org.nz
+# This file can be used to override the default puppet settings.
+# See the following links for more details on what settings are available:
+# - https://puppet.com/docs/puppet/latest/config_important_settings.html
+# - https://puppet.com/docs/puppet/latest/config_about_settings.html
+# - https://puppet.com/docs/puppet/latest/config_file_main.html
+# - https://puppet.com/docs/puppet/latest/configuration.html
+[server]
+vardir = /opt/puppetlabs/server/data/puppetserver
+logdir = /var/log/puppetlabs/puppetserver
+rundir = /var/run/puppetlabs/puppetserver
+pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
+codedir = /etc/puppetlabs/code
+```
+ 
+# Puppet-agent config setup
 *puppet.conf is found at ```/etc/puppet/puppet.conf```*
  
 ##### server config
