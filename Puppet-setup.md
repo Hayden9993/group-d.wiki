@@ -29,18 +29,33 @@ export PATH=/opt/puppetlabs/bin:$PATH
 ```
  
 # Puppet config setup
-*puppet.conf is found at ```/etc/puppetlabs/puppet```*
+*puppet.conf is found at ```/etc/puppet/puppet.conf```*
+ 
+##### server config
+```
+[main]
+ssldir = /var/lib/puppet/ssl
+certname = mgmt-d.foo.org.nz
+server = mgmt-d
+
+[master]
+vardir = /var/lib/puppet
+cadir  = /var/lib/puppet/ssl/ca
+dns_alt_names = puppet
+```
+ 
+###### Agent config
  
 ```
-[server]
-vardir = /opt/puppetlabs/server/data/puppetserver
-logdir = /var/log/puppetlabs/puppetserver
-rundir = /var/run/puppetlabs/puppetserver
-pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
-codedir = /etc/puppetlabs/code
-
 [main]
-certname = mgmt-d.foo.org.nz
+ssldir = /var/lib/puppet/ssl
+certname = db-d.foo.org.nz
+server = mgmt-d
+
+[master]
+vardir = /var/lib/puppet
+cadir  = /var/lib/puppet/ssl/ca
+dns_alt_names = puppet
 ```
  
 # Create site.pp
