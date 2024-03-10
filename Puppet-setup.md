@@ -51,21 +51,6 @@ codedir = /etc/puppetlabs/code
 # Puppet-agent config setup
 *puppet.conf is found at ```/etc/puppet/puppet.conf```*
  
-##### server config
-```
-[main]
-ssldir = /var/lib/puppet/ssl
-certname = mgmt-d.foo.org.nz
-server = mgmt-d
-
-[master]
-vardir = /var/lib/puppet
-cadir  = /var/lib/puppet/ssl/ca
-dns_alt_names = puppet
-```
- 
-###### agent config
- 
 ```
 [main]
 ssldir = /var/lib/puppet/ssl
