@@ -48,6 +48,19 @@ pidfile = /var/run/puppetlabs/puppetserver/puppetserver.pid
 codedir = /etc/puppetlabs/code
 ```
  
+# Installing puppet agent
+
+```
+wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
+sudo dpkg -i puppet6-release-bionic.deb
+sudo apt update
+
+sudo apt-get install puppet-agent
+export PATH=/opt/puppetlabs/bin:$PATH$ sudo systemctl
+```
+
+*If you are having issues with the puppet service being masked use: ```systemctl unmask puppet```* 
+ 
 # Puppet-agent config setup
 *puppet.conf is found at ```/etc/puppet/puppet.conf```*
  
@@ -76,19 +89,7 @@ sudo mkdir manifests
 cd manifests
 sudo touch site.pp
 ```
- 
-# Installing puppet agent
 
-```
-wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
-sudo dpkg -i puppet6-release-bionic.deb
-sudo apt update
-
-sudo apt-get install puppet-agent
-export PATH=/opt/puppetlabs/bin:$PATH$ sudo systemctl
-```
-
-*If you are having issues with the puppet service being masked use: ```systemctl unmask puppet```* 
 
 
 
