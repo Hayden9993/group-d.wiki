@@ -65,7 +65,10 @@ sudo dpkg -i puppet6-release-bionic.deb
 sudo apt update
 
 sudo apt-get install puppet-agent
+export PATH=/opt/puppetlabs/bin:$PATH$ sudo systemctl
 ```
+
+*If you are having issues with the puppet service being masked use: ```systemctl unmask puppet```* 
 
 
 
