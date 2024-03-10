@@ -44,7 +44,7 @@ cadir  = /var/lib/puppet/ssl/ca
 dns_alt_names = puppet
 ```
  
-###### Agent config
+###### agent config
  
 ```
 [main]
