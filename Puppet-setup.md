@@ -130,3 +130,34 @@ sudo puppetserver ca sign --all
 
 
 ![11](https://github.com/Hayden9993/group-d/assets/64877434/59835be7-9527-4f77-a291-52697b580a5a)
+
+# Ensure Vim is Not Installed on the DB Server
+```
+sudo apt remove vim -y
+## The -y flag automatically answers 'yes' to prompt
+```
+
+# Edit the site.pp File on Puppetmaster
+```
+sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp
+
+node 'db-d.foo.org.nz' {
+  package { 'vim':
+    ensure => present,
+  }
+}
+```
+
+# Apply the Configuration on the DB Server
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+```
+# Verify the Installation
+
+dpkg -l | grep vim
+
+
+![Screenshot 2024-03-11 215517](https://github.com/Hayden9993/group-d/assets/64877434/6f0c27f3-dd4d-41ff-adca-50907fa58399)
+
+
+
