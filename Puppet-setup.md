@@ -14,7 +14,7 @@
  
 ---
  
-# Installing puppetserver
+# Installing puppetmaster
 
 *Make sure before installing that no other versions of puppet exist on the machine*
 
@@ -23,8 +23,8 @@ sudo wget https://apt.puppetlabs.com/puppet6-release-bionic.deb
 sudo dpkg -i puppet6-release-bionic.deb
 sudo apt update
 
-sudo apt-get install puppetserver
-sudo systemctl start puppetserver
+sudo apt-get install puppetmaster
+sudo systemctl start puppetmaster
 export PATH=/opt/puppetlabs/bin:$PATH
 ```
  
