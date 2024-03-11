@@ -90,6 +90,36 @@ cd manifests
 sudo touch site.pp
 ```
 
+# Cleanup/Troubleshooting for Master and Agent
+```
+sudo apt-get remove --purge puppet puppetmaster/Agent
+sudo apt-get autoremove
+```
+# Regenerate the CA and Certificates on server 
+```
+sudo puppetserver ca clean --all
+sudo rm -rf /etc/puppetlabs/puppet/ssl/*
+sudo systemctl restart puppetserver
+```
+#  Clear Agent SSL Certificates
+```
+sudo systemctl stop puppet
+sudo rm -rf /etc/puppetlabs/puppet/ssl/*
+## Restart the Puppet agent and trigger a new certificate signing request (CSR):
+sudo puppet agent -t
+```
+# Updating the /etc/hosts file to map hostnames to IP addresses
+```
+<IP_address_of_Puppet_server> mgmt-d.foo.org.nz
+```
 
-
+# Connecting the agent to the puppetmaster
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+``` 
+# List the signing requests and sign the agent's key:
+```
+sudo puppetserver ca list
+sudo puppetserver ca sign --all
+``` 
 
