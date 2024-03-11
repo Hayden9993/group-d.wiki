@@ -122,10 +122,10 @@ sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 
 
 # List the signing requests and sign the agent's key:
-
+```
 sudo puppetserver ca list
-
 sudo puppetserver ca sign --all
+```
 
 
 
