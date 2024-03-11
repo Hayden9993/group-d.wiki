@@ -116,8 +116,6 @@ sudo puppet agent -t
 # Connecting the agent to the puppetmaster
 ```
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
-
-![22](https://github.com/Hayden9993/group-d/assets/64877434/5fa9a0b8-0532-4cb7-a41f-e2108a0b2fe1)
 ```
 
 # List the signing requests and sign the agent's key:
