@@ -114,13 +114,19 @@ sudo puppet agent -t
 ```
 
 # Connecting the agent to the puppetmaster
-```
+
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
-```
+
+![22](https://github.com/Hayden9993/group-d/assets/64877434/f0b2a7a6-e9dd-4160-8cef-e9e1044c4273)
+
+
 
 # List the signing requests and sign the agent's key:
-```
-sudo puppetserver ca list
-sudo puppetserver ca sign --all
-``` 
 
+sudo puppetserver ca list
+
+sudo puppetserver ca sign --all
+
+
+
+![11](https://github.com/Hayden9993/group-d/assets/64877434/59835be7-9527-4f77-a291-52697b580a5a)
