@@ -78,7 +78,8 @@ sudo cp ntp.conf.erb /etc/puppetlabs/code/modules/ntp_service/templates/
 # Applying the Module 
 * Add one line to the end of the site.pp file,which is located in this path: /etc/puppetlabs/code/environments/production/manifests/site.pp , include ntp_service
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/6d9fd6a2-6608-447e-83d2-e231e5e8d602)
+![image](https://github.com/Hayden9993/group-d/assets/64877434/671d7ea7-a7df-49f4-a14e-797fc1008d25)
+
 
 # Run the puppet agent (lab says we should alias it)
 ```
