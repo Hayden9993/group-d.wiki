@@ -86,7 +86,7 @@ sudo cp ntp.conf.erb /etc/puppetlabs/code/modules/ntp_service/templates/
  sudo /opt/puppetlabs/puppet/bin/puppet agent --server=mgmt-d --no-daemonize --verbose --onetime
 ```
 
-* Note: The alias to this is connect_puppet_agent, the alias test_puppet_agent is for this command: sudo /opt/puppetlabs/puppet/bin/puppet agent --test. The aliases have been configured and documented on this page: https://github.com/Hayden9993/group-d/wiki/Creating-aliases
+* Note: The alias to this is connect_puppet_agent, the alias test_puppet_agent is for this command: sudo /opt/puppetlabs/puppet/bin/puppet agent --test. look for aliases documentation on: https://github.com/Hayden9993/group-d/wiki/Creating-aliases
 
 # Testing the puppet agent 
 
