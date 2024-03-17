@@ -76,7 +76,7 @@ sudo cp ntp.conf.erb /etc/puppetlabs/code/modules/ntp_service/templates/
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/56533087-2636-4cb1-adea-b9eb5db74463)
 
 # Applying the Module 
-* Add one line to the end of the site.pp file,which is located in this path: /etc/puppetlabs/code/environments/production/manifests/site.pp , include ntp_service
+* Add one line to the end of the site.pp file, /etc/puppetlabs/code/environments/production/manifests/site.pp , include ntp_service
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/671d7ea7-a7df-49f4-a14e-797fc1008d25)
 
