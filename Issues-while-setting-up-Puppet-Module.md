@@ -15,12 +15,14 @@ Tried commands on this page and the testing worked
 https://github.com/Hayden9993/group-d/wiki/Useful-commands-for-troubleshooting-to-fix-broken-packages
 
 # Solution!
-```
+
 Use This command to get error messages
 
 sudo less /var/log/puppetlabs/puppetserver/puppetserver.log
 
+
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/508c0f0a-6d9a-48fd-bcd3-893b3414a58a)
+
 
 * Add namespaces to the classes in init.pp
 ```
@@ -65,4 +67,9 @@ class ntp_service::service {
   }
 }
 ```
+
+# Notify the user
+Not getting the output as mentioned in the lab but ntp is running 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/76557323-5d2b-44f8-8941-efc5283c21f6)
 
