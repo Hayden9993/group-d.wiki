@@ -57,7 +57,7 @@ class exampleClass {
  
 Example .pp file
  
-**install.pp**
+*install.pp*
  
 ```
 class exampleClass::install {
