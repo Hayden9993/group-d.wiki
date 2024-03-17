@@ -16,9 +16,8 @@ https://github.com/Hayden9993/group-d/wiki/Useful-commands-for-troubleshooting-t
 
 # Solution!
 
-Use This command to get error messages
-
-sudo less /var/log/puppetlabs/puppetserver/puppetserver.log
+First print all the error messages using the command: 
+ sudo less /var/log/puppetlabs/puppetserver/puppetserver.log
 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/508c0f0a-6d9a-48fd-bcd3-893b3414a58a)
