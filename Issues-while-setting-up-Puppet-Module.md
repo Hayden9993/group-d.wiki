@@ -71,5 +71,5 @@ class ntp_service::service {
 # Notify the user
 Not getting the output as mentioned in the lab but ntp is running 
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/76557323-5d2b-44f8-8941-efc5283c21f6)
+![image](https://github.com/Hayden9993/group-d/assets/64877434/fbe5b149-0139-4dc9-9ae4-fd1f03ba0a7c)
 
