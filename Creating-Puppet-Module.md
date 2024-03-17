@@ -47,8 +47,7 @@ class sudo {
 
 **note: The source (when referencing a file in the module file directory) wont include /file in the path. The route puppet:///modules/sudo points to inside of the modules file directory**
  
-## Package directory
- 
+## Templates directory
  
 ---
  
