@@ -6,13 +6,75 @@
 
 ```
 cd ~
-git clone 
+git clone https://github.com/OlayinkaOP/OE2.git
+sudo cp /OE2/50-server.conf /etc/puppetlabs/code/modules/mariadb/files/50-server.conf
 ```
 
 ## mariadb install.pp
 
+```
+class mariadb::install {
+        package { "mariadb-server" :
+                ensure => present,
+                require => User["mysql"],
+        }
+        user { "mysql":
+                ensure => present,
+                comment => "MariaDB user",
+                gid => "mysql",
+                shell => "/bin/false",
+                require => Group["mysql"],
+        }
+        group { "mysql" :
+                ensure => present,
+        }
+}
+```
+
 ## mariadb config.pp
-
+ 
+```
+class mariadb::config {
+        file { "/etc/mysql/mariadb.conf.d/50-server.cnf":
+                ensure => present,
+                source => "puppet:///modules/mariadb/50-server.cnf",
+        mode => "0444",
+        owner => "root",
+        group => "root",
+        require => Class["mariadb::install"],
+        notify => Class["mariadb::service"],
+        }
+}
+```
+ 
 ## mariadb service.pp
-
+ 
+```
+class mariadb::service {
+        service { "mysql" :
+                ensure => running,
+                hasstatus => true,
+                hasrestart => true,
+                enable => true,
+                require => Class["mariadb::config"],
+        }
+}
+```
+ 
 ## mariadb init.pp
+ 
+```
+class mariadb {
+        include mariadb::install, mariadb::config, mariadb::service
+}
+```
+ 
+## include in production environment 
+  
+make sure ```include mariadb``` is inside of the site.pp file in production environment
+ 
+```
+node 'db-d.foo.org.nz' {
+include mariadb
+}
+```
