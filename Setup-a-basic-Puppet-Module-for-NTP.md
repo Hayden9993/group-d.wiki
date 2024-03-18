@@ -118,10 +118,13 @@ class ntp_service::notify {
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/1924dcb3-23b1-4c63-88a5-17e238dbd4f1)
 
-# Run test_puppet_agent
+# Run test_puppet_agent on management server 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/f072409b-dc7d-4572-a27b-d69b4bdd905c)
 
+# Run test_puppet_agent on database server 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/d71ef79a-2bd7-47ac-8d22-e9862d05950b)
 
 
 
