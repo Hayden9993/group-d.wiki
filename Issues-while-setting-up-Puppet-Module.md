@@ -72,3 +72,34 @@ Not getting the output as mentioned in the lab but ntp is running
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/fbe5b149-0139-4dc9-9ae4-fd1f03ba0a7c)
 
+# Solution to get the ntp service running message
+ Change the script code to this at the end of the init.pp file
+```
+class ntp_service::notify {
+  exec { 'check_ntp_status':
+    command     => '/bin/systemctl is-active ntp',
+    refreshonly => true,
+    logoutput   => true,
+    notify      => Notify['ntp_status'],
+  }
+
+  exec { 'notify_ntp_status':
+    command     => '/bin/systemctl is-active ntp',
+    refreshonly => true,
+    logoutput   => true,
+    subscribe   => Exec['check_ntp_status'],
+    notify      => Notify['ntp_status'],
+  }
+
+  notify { 'ntp_status':
+    message  => 'NTP service is running',
+    withpath => false,
+    subscribe => Exec['notify_ntp_status'],
+  }
+}
+```
+# Got the message with ntp service running 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/219068cb-aa02-4680-8b20-6b6b1caa3920)
+
+
