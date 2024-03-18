@@ -118,9 +118,9 @@ class ntp_service::notify {
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/1924dcb3-23b1-4c63-88a5-17e238dbd4f1)
 
-# Run test_puppet_agent ( This should run without errors)
+# Run test_puppet_agent
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/cfdd6923-fd9a-4438-9229-2f9fca5dc9ed)
+![image](https://github.com/Hayden9993/group-d/assets/64877434/f072409b-dc7d-4572-a27b-d69b4bdd905c)
 
 
 
