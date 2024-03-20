@@ -28,3 +28,18 @@ class nagios {
         include nagios::install, nagios::service, nagios::config
 }
 ```
+
+## install.pp configuration
+```
+
+```
+ 
+## service.pp configuration
+```
+
+```
+ 
+## config.pp configuration
+```
+
+```
