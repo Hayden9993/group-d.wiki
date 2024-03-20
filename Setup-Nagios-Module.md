@@ -1,1 +1,16 @@
-test
+## Creating directory structure
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/82161e25-42a9-470d-a516-1eb665ed7b0f)
+ 
+## include nagios in production environment for management server
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/a38027ff-c780-49bd-842c-eec9318a2d00)
+ 
+```
+node 'mgmt-d.foo.org.nz' {
+include sudo
+include ntp_service
+include nagios
+package { 'vim' : ensure => present }
+}
+```
