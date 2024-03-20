@@ -14,3 +14,7 @@ include nagios
 package { 'vim' : ensure => present }
 }
 ```
+ 
+# Manifest configuration 
+
+## init.pp configuration
