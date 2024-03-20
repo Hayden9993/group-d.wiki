@@ -1,3 +1,10 @@
+Example: 
+https://github.com/awaseroot/awaseroot/blob/master/puppet/modules/nagios3/manifests/init.pp
+
+
+
+
+
 ## Creating directory structure
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/82161e25-42a9-470d-a516-1eb665ed7b0f)
