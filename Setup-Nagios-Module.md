@@ -31,7 +31,22 @@ class nagios {
 
 ## install.pp configuration
 ```
-
+class nagios::install {
+        package { "nagios-3" :
+                ensure => present,
+                require User["nagios"],
+        }
+        user{ "nagios" :
+                ensure => present,
+                comment => "nagios user",
+                gid => "nagios",
+                shell => "/bin/false",
+                require => Group["nagios"],
+        }
+        group{ "nagios" :
+                ensure => present,
+        }
+}
 ```
  
 ## service.pp configuration
