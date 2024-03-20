@@ -4,6 +4,12 @@ sudo apt-get autoclean
 sudo apt-get clean
 sudo apt-get autoremove
 ```
+
+#### purge package
+ 
+```
+sudo dpkg -P nagios3
+```
 # Reset APT Configuration`
 ```
 sudo mv /var/lib/dpkg/info /var/lib/dpkg/info_old
