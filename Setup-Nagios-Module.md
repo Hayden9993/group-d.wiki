@@ -28,19 +28,16 @@ package { 'vim' : ensure => present }
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/02507f7f-e8ab-4b24-a149-2d2516e72863)
 
  
-1. Creating Classes
+## Creating Classes
 
-## init.pp configuration
+* init.pp configuration
 ```
 class nagios {
         include nagios::install, nagios::service, nagios::config
 }
 ```
-2. Installation of nagios
+1. Installation of nagios
 * The install class should create a nagios group and a nagios user. It should install the nagios3 package.
-
-
-## install.pp configuration
 ```
 class nagios::install {
  # Prerequisite packages
@@ -67,7 +64,7 @@ class nagios::install {
 }
 ```
  
-## service.pp configuration
+2. service.pp configuration
 ```
 
 ```
