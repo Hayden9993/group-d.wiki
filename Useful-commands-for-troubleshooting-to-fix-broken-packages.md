@@ -1,4 +1,7 @@
 # Remove Partially Installed Packages
+ 
+#### clean and remove failed packages
+ 
 ```
 sudo apt-get autoclean
 sudo apt-get clean
