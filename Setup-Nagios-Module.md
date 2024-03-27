@@ -28,7 +28,7 @@ package { 'vim' : ensure => present }
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/02507f7f-e8ab-4b24-a149-2d2516e72863)
 
  
-# Creating Classes
+1. Creating Classes
 
 ## init.pp configuration
 ```
@@ -36,7 +36,7 @@ class nagios {
         include nagios::install, nagios::service, nagios::config
 }
 ```
-2. installation of nagios
+2. Installation of nagios
 
 ## install.pp configuration
 ```
