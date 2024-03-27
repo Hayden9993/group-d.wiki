@@ -37,24 +37,33 @@ class nagios {
 }
 ```
 2. Installation of nagios
+* The install class should create a nagios group and a nagios user. It should install the nagios3 package.
+
 
 ## install.pp configuration
 ```
 class nagios::install {
-        package { "nagios-3" :
-                ensure => present,
-                require User["nagios"],
-        }
-        user{ "nagios" :
-                ensure => present,
-                comment => "nagios user",
-                gid => "nagios",
-                shell => "/bin/false",
-                require => Group["nagios"],
-        }
-        group{ "nagios" :
-                ensure => present,
-        }
+ # Prerequisite packages
+ $prerequisite_packages = ['autoconf', 'gcc', 'libc6', 'make', 'wget', 'unzip', 'apache2', 'php', 'libapache2-mod-php7.2', 'libgd-dev']
+ # Ensure the Nagios group exists
+ group { 'nagios':
+   ensure => present,
+ }
+ # Ensure the Nagios user exists and belongs to the Nagios group
+ user { 'nagios':
+   ensure  => present,
+   gid     => 'nagios',
+   require => Group['nagios'],
+ }
+ # Install prerequisite packages
+ package { $prerequisite_packages:
+   ensure => installed,
+ }
+ # Install the Nagios package (nagios3)
+ package { 'nagios3':
+   ensure => installed,
+   require => Package['apache2'],
+ }
 }
 ```
  
