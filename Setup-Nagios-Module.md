@@ -36,6 +36,7 @@ class nagios {
         include nagios::install, nagios::service, nagios::config
 }
 ```
+2. installation of nagios
 
 ## install.pp configuration
 ```
