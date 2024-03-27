@@ -8,7 +8,7 @@ sudo apt-get autoremove
 #### purge package
  
 ```
-sudo dpkg -P nagios3
+sudo apt-get purge
 ```
 # Reset APT Configuration`
 ```
