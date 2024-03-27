@@ -37,7 +37,9 @@ class nagios {
 }
 ```
 1. Installation of nagios
-* The install class should create a nagios group and a nagios user. It should install the nagios3 package.
+
+
+ The install class should create a nagios group and a nagios user. It should install the nagios3 package.
 ```
 class nagios::install {
  # Prerequisite packages
@@ -65,6 +67,9 @@ class nagios::install {
 ```
  
 2. service.pp configuration
+
+The service class should enable the nagios3 service and ensure that it is running. When the service is running you
+should be able to reach its web interface by visit http://<your server ip>/nagios3 with a web browser
 ```
 
 ```
