@@ -28,7 +28,7 @@ package { 'vim' : ensure => present }
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/02507f7f-e8ab-4b24-a149-2d2516e72863)
 
  
-# Manifest configuration 
+# Creating Classes
 
 ## init.pp configuration
 ```
