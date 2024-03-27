@@ -68,8 +68,7 @@ class nagios::install {
  
 2. service.pp configuration
 
-The service class should enable the nagios3 service and ensure that it is running. When the service is running you
-should be able to reach its web interface by visit http://<your server ip>/nagios3 with a web browser
+The service class should enable the nagios3 service and ensure that it is running. 
 ```
 
 ```
