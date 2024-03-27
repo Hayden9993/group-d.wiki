@@ -43,7 +43,7 @@ class nagios {
 ```
 class nagios::install {
  # Prerequisite packages
- $prerequisite_packages = ['autoconf', 'gcc', 'libc6', 'make', 'wget', 'unzip', 'apache2', 'php', 'libapache2-mod-php7.2', 'libgd-dev']
+ $prerequisite_packages = ['apache2', 'nagios-plugins']
  # Ensure the Nagios group exists
  group { 'nagios':
    ensure => present,
