@@ -112,7 +112,15 @@ package { 'vim' : ensure => present }
 
 ## Connecting to Nagios web server 
 
-Using the public IP address of the management server http://20.37.209.12/nagios3
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/afca8bbc-14ef-477e-86df-d6cf0e623912)
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/4d0569c1-c693-4ba3-a9ba-0d94e732091c)
+
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/af0d190b-d405-4195-900e-7bc79193b83a)
+
+
+## Open RDP file by clicking on the google chrome option
+
+
 
