@@ -122,5 +122,13 @@ package { 'vim' : ensure => present }
 
 ## Open RDP file by clicking on the google chrome option
 
+![image](https://github.com/Hayden9993/group-d/assets/64877434/e47b9585-6353-4f1f-b630-7213f85e66c0)
 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/bfc2feb9-6e87-42c9-84cd-54d7b5dda269)
+
+
+## You will enter in your student account and from there connect to the nagios account by http://<mgmt-ip> nagios3
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/094d0a19-5a0d-4dc6-adc5-5e5183e5dd11)
 
