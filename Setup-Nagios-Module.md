@@ -132,3 +132,5 @@ package { 'vim' : ensure => present }
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/094d0a19-5a0d-4dc6-adc5-5e5183e5dd11)
 
+## Successful Login  
+![image](https://github.com/Hayden9993/group-d/assets/64877434/3bcc9364-f116-45bd-9d1d-07e1d9f4b3b5)
