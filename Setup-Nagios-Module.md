@@ -29,7 +29,7 @@ package { 'vim' : ensure => present }
 
  
 ## Creating Classes
-```
+
 1. Installation of nagios
 
 
@@ -49,8 +49,6 @@ class nagios::install {
         ensure => present,
         }
 }
-
-
 ```
  
 2. service.pp configuration
@@ -72,4 +70,10 @@ class nagios::service {
 3. config.pp configuration
 ```
 
+```
+4. Add classes to init.pp 
+```
+class nagios {
+  include nagios::install, nagios::service, nagios::config
+}
 ```
