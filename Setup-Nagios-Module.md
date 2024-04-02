@@ -64,14 +64,14 @@ class nagios::install {
 The service class should enable the nagios3 service and ensure that it is running. 
 ```
 class nagios::service {
-service { "nagios3" :
-ensure => running,
-hasstatus => true,
-hasrestart => true,
-enable => true,
-require => Class["nagios::config"],
-}
-}
+  service { "nagios3" :
+    ensure => running,
+    hasstatus => true,
+    hasrestart => true,
+    enable => true,
+    require => Class["nagios::config"],
+  }
+ }
 
 ```
  
