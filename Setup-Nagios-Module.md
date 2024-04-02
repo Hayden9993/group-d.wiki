@@ -95,7 +95,7 @@ class nagios {
 }
 ```
 
-5. include nagios in production environment for management server
+5. include nagios in production environment (site.pp) for management server
 ```
 node 'mgmt-d.foo.org.nz' {
 include sudo
