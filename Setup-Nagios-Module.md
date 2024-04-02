@@ -111,3 +111,8 @@ package { 'vim' : ensure => present }
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/ec591cea-723d-4626-89ee-377af5d7db5d)
 
 ## Connecting to Nagios web server 
+
+Using the public IP address of the management server http://20.37.209.12/nagios3
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/afca8bbc-14ef-477e-86df-d6cf0e623912)
+
