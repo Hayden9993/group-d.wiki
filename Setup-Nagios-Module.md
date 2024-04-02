@@ -69,6 +69,35 @@ class nagios::service {
  
 3. config.pp configuration
 ```
+class nagios::config {
+    file { "/etc/nagios3/nagios.cfg":
+        ensure => present,
+        source => "puppet:///modules/nagios/nagios.cfg",
+        mode => "0444",
+        owner => "root",
+        group => "root",
+        require => Class["nagios::install"],
+        notify => Class["nagios::service"],
+    }
+    file { "/etc/nagios3/htpasswd.users":
+        ensure => present,
+        source => "puppet:///modules/nagios/htpasswd.users",
+        mode => "0444",
+        owner => "root",
+        group => "root",
+        require => Class["nagios::install"],
+        notify => Class["nagios::service"],
+    }
+    file { "/etc/nagios3/conf.d":
+        ensure => present,
+        mode => "0775",
+        owner => "root",
+        group => "puppet",
+        require => Class["nagios::install"],
+        notify => Class["nagios::service"],
+
+    }
+}
 
 ```
 4. Add classes to init.pp 
