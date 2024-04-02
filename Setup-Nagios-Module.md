@@ -88,14 +88,19 @@ class nagios::config {
 }
 
 ```
-4. Add classes to init.pp 
+
+4. Creating /etc/nagios3/nagios.cfg file
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/6db0b622-d6cc-4ffc-81b1-452dd83fca29)
+ 
+5. Add classes to init.pp 
 ```
 class nagios {
   include nagios::install, nagios::service, nagios::config
 }
 ```
 
-5. include nagios in production environment (site.pp) for management server
+6. include nagios in production environment (site.pp) for management server
 ```
 node 'mgmt-d.foo.org.nz' {
 include sudo
