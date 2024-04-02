@@ -42,34 +42,36 @@ class nagios {
  The install class should create a nagios group and a nagios user. It should install the nagios3 package.
 ```
 class nagios::install {
- # Prerequisite packages
- $prerequisite_packages = ['apache2', 'nagios-plugins']
- # Ensure the Nagios group exists
- group { 'nagios':
-   ensure => present,
- }
- # Ensure the Nagios user exists and belongs to the Nagios group
- user { 'nagios':
-   ensure  => present,
-   gid     => 'nagios',
-   require => Group['nagios'],
- }
- # Install prerequisite packages
- package { $prerequisite_packages:
-   ensure => installed,
- }
- # Install the Nagios package (nagios3)
- package { 'nagios3':
-   ensure => installed,
-   require => Package['apache2'],
- }
+        package{ "nagios3":
+        ensure=>present,
+        }
+        package { "apache2-utils":
+                ensure => present,
+        }
+        user { "nagios":
+        ensure => present,
+        }
+        group { "nagios":
+        ensure => present,
+        }
 }
+
+
 ```
  
 2. service.pp configuration
 
 The service class should enable the nagios3 service and ensure that it is running. 
 ```
+class nagios::service {
+service { "nagios3" :
+ensure => running,
+hasstatus => true,
+hasrestart => true,
+enable => true,
+require => Class["nagios::config"],
+}
+}
 
 ```
  
