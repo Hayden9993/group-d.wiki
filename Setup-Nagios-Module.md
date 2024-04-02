@@ -110,3 +110,4 @@ package { 'vim' : ensure => present }
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/ec591cea-723d-4626-89ee-377af5d7db5d)
 
+## Connecting to Nagios web server 
