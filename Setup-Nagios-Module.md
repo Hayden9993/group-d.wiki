@@ -105,3 +105,8 @@ include nagios
 package { 'vim' : ensure => present }
 }
 ```
+
+## Apply the module and testing the server 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/ec591cea-723d-4626-89ee-377af5d7db5d)
+
