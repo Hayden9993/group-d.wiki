@@ -144,4 +144,7 @@ class nagios::config {
 }
 ```
 
- Restart nagios3 and test the server 
+3. Restart nagios3 and test the server
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/60510a55-24b4-4cb0-bb46-2a237d386fbe)
+ 
