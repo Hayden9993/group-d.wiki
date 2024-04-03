@@ -84,5 +84,26 @@ class nagios::config {
 
 
 # Hosts groups
+```
+  # Creating Nagios host groups
+
+    nagios_hostgroup { "groupd-ssh-servers":
+        target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+        mode => "0444",
+        alias => "ssh servers",
+        members => "db-d, backup-d, app-d, mgmt-d",
+    }
+    nagios_hostgroup { "db-servers":
+         target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+        mode => "0444",
+        alias => "db servers",
+        members => "db-d",
+    }
+}
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/16e2bf4f-4fe1-4183-9a5f-c28f345fa865)
+
 
 # Services 
+```
