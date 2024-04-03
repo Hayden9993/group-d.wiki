@@ -107,3 +107,39 @@ class nagios::config {
 
 # Services 
 ```
+
+        # Creating Nagios services
+
+    nagios_service {"ssh":
+        service_description => "ssh service",
+        hostgroup_name => "groupd-ssh-servers",
+        target => "/etc/nagios3/conf.d/ppt_services.cfg",
+        check_command => "check_ssh",
+        max_check_attempts => 3,
+        retry_check_interval => 1,
+        normal_check_interval => 5,
+        check_period => "24x7",
+        notification_interval => 30,
+        notification_period => "24x7",
+        notification_options => "w,u,c",
+        contact_groups => "admins",
+        mode => "0444",
+    }
+
+    nagios_service {"mariaDB":
+        service_description => "mariaDB servers",
+        hostgroup_name => "db-servers",
+        target => "/etc/nagios3/conf.d/ppt_services.cfg",
+        check_command => "check_mysql",
+        max_check_attempts => 3,
+        retry_check_interval => 1,
+        normal_check_interval => 5,
+        check_period => "24x7",
+        notification_interval => 30,
+        notification_period => "24x7",
+        notification_options => "w,u,c",
+        contact_groups => "admins",
+        mode => "0444",
+    }
+}
+```
