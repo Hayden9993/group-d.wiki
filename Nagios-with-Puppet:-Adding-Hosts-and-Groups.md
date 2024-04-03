@@ -143,3 +143,5 @@ class nagios::config {
     }
 }
 ```
+
+ Restart nagios3 and test the server 
