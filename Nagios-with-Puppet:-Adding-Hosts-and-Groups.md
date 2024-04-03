@@ -1,6 +1,6 @@
 # Create Hosts 
 
-## Congig.pp File
+## Config.pp File
 ```
 class nagios::config {
     file { "/etc/nagios3/nagios.cfg":
@@ -81,3 +81,7 @@ class nagios::config {
 2. Check nagios using http://20.37.209.12/nagios3 and the servers should be up now. 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/b0cb46ba-1b87-47b4-89d0-da5967721b27)
+
+
+# Hosts groups
+
