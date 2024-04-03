@@ -85,3 +85,4 @@ class nagios::config {
 
 # Hosts groups
 
+# Services 
