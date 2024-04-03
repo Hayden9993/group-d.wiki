@@ -75,3 +75,9 @@ class nagios::config {
     mode                  => "0444",
  }
 }
+```
+1. Restart nagios3 and test using sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+
+2. Check nagios using http://20.37.209.12/nagios3 and the servers should be up now. 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/b0cb46ba-1b87-47b4-89d0-da5967721b27)
