@@ -18,6 +18,10 @@ commented out bind-address to allow remote connections to the mariadb server
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/57ed93c2-50eb-4972-8192-e72bda2835f3)
  
+## Modified the check_command line for the mariaDB service in nagios module config.pp in manifests
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/023c0de6-fa49-4cc2-ba62-cdf21dcb2853)
+
 
  
 
