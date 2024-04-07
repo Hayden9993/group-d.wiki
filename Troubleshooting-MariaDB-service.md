@@ -22,7 +22,16 @@ commented out bind-address to allow remote connections to the mariadb server
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/023c0de6-fa49-4cc2-ba62-cdf21dcb2853)
 
+## apply the new nagios config and check if the changes solved the critical issue
 
+##### applying catalog
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/dae39880-454d-437b-ba3d-b3291976cc7c)
+
+##### Restarting nagios3 service
  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/0bef4b1e-9ed4-45f1-aa0c-6ea93a71b1de)
+ 
+
 
  
