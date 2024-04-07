@@ -13,4 +13,12 @@ commented out bind-address to allow remote connections to the mariadb server
 ## Checking user was made successfully 
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/2adfcea1-6031-4703-ba27-7ef084c1d1b9)
+
+## Checking if mgmt-d can connect to db remotely using check_mysql manually
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/57ed93c2-50eb-4972-8192-e72bda2835f3)
+ 
+
+ 
+
  
