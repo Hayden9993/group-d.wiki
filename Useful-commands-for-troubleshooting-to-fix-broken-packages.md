@@ -27,3 +27,8 @@ sudo puppet parser validate /etc/puppetlabs/code/modules/ntp_service/manifests/i
 ```
 puppet-lint /etc/puppetlabs/code/modules/ntp_service/manifests/init.pp
 ```
+
+# Test/apply puppet config
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+```
