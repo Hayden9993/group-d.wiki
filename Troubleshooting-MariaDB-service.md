@@ -2,7 +2,7 @@
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/731440f5-52f9-4c19-a2ee-9eb31537faf3)
  
-This was to allow remote connections to the mariadb server
+commented out bind-address to allow remote connections to the mariadb server
  
 ## Creating nagios user on the mariadb database on the db-d machine
  
