@@ -84,4 +84,8 @@ include mariadb
 
 ## Modification to 50-server.cnf file in mariadb/files
 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/ddb2cfba-dad4-4c8b-8a85-adf636664337)
+ 
+This modification was made to allow remote connection to the mariadb server
+
 
