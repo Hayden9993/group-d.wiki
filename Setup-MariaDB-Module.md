@@ -82,3 +82,6 @@ include mariadb
 ## db puppet test output example
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/f3a41377-3972-4482-8266-9641fd363d73)
 
+## Modification to 50-server.cnf file in mariadb/files
+
+
