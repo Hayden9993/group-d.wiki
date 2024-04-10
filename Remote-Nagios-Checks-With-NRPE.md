@@ -75,4 +75,25 @@ file{ "/etc/nagios/nrpe.cfg":
 
 *the -w and -c parametres can be changed for testing purposes to test if the command is working*
  
+##  Nagios Server Configuration
 
+### install plugins inside install.pp for the Nagios module
+```
+class nagios::install {
+        package{ "nagios3":
+        ensure=>present,
+        }
+        package { "apache2-utils":
+                ensure => present,
+        }
+        package { "nagios-nrpe-plugin":
+                ensure => present,
+        }
+        user { "nagios":
+        ensure => present,
+        }
+        group { "nagios":
+        ensure => present,
+        }
+}
+```
