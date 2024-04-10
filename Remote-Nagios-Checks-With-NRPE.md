@@ -20,7 +20,7 @@
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/6e6e85c7-a2d0-49e1-bad8-34a6b38094ce)
  
-## Install NRPE server using install.pp
+##### setting up install.pp
 ```
 class nrpe::install {
         package{"nagios-nrpe-server":
