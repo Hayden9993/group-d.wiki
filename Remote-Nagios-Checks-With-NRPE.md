@@ -109,3 +109,24 @@ nagios_hostgroup{ "Remote-Disks":
         members => "db-d", "backup-d", "app-d", "mgmt-d"
 }
 ```
+
+### service.pp from Nagios module 
+```
+# new service for disk check via NRPE
+
+    nagios_service {"root_disk_check":
+        service_description => "Root Disk Space",
+        hostgroup_name => "Remote-Disks",
+        target => "/etc/nagios3/conf.d/ppt_services.cfg",
+        check_command => "check_nrpe!check_sda1",
+        max_check_attempts => 3,
+        retry_check_interval => 1,
+        normal_check_interval => 5,
+        check_period => "24x7",
+        notification_interval => 30,
+        notification_period => "24x7",
+        notification_options => "w,u,c",
+        contact_groups => "admins",
+        mode => "0444",
+    }
+```
