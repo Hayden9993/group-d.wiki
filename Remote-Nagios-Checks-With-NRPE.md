@@ -1,5 +1,5 @@
 ## Installing nagios-nrpe-server on all nodes
 
-![image](https://github.com/Hayden9993/group-d/assets/125922692/6537a071-d3e3-425d-a24b-ceff360cd6ec)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/79475af1-2ced-46eb-bf19-c008b1a5ce52)
  
-*Created a node that contains all hosts to tidy up this file rather than have repeated calls in each node*
+*Added nagios-nrpe-server package to all nodes*
