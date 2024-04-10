@@ -62,5 +62,10 @@ file{ "/etc/nagios/nrpe.cfg":
 ### copying the nrpe config to the puppet nrpe module file
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/9359bcc9-69f5-4310-9078-3bc36b34758a)
+
+#### modifying the file so it allows connections from our management server
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/62986781-75ed-4684-8e7b-ba0854960260)
+
  
 
