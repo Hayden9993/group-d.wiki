@@ -31,6 +31,17 @@ class nrpe::install {
 ````
 
 ##### setting up service.pp
+```
+class nrpe::service {
+    service { "nagios-nrpe-server":
+    ensure     => running,
+    hasstatus  => true,
+    hasrestart => true,
+    enable     => true,
+    require    => Class["nrpe::config"],
+  }
+}
+```
 
-![image](https://github.com/Hayden9993/group-d/assets/125922692/af9c575a-8c5b-40ab-8c81-2df5c786ce0c)
+
 
