@@ -73,6 +73,6 @@ file{ "/etc/nagios/nrpe.cfg":
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/bb015929-abd7-4ac0-803c-b001a5ba64dd)
 
-
+*the -w and -c parametres can be changed for testing purposes to test if the command is working*
  
 
