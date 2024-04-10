@@ -16,6 +16,8 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/468bbd86-c68d-44d5-901b-426072d07d35)
 
+*For testing purposes we will want to modifying the -w and -c parameters to change the warning and critical levels*
+
 #### setting up init.pp
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/6e6e85c7-a2d0-49e1-bad8-34a6b38094ce)
