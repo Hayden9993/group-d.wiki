@@ -1,7 +1,11 @@
-## Installing nagios-nrpe-server on all nodes
+## Creating nrpe module
+
+##### changing site.pp node to include new nrpe module
 
 ```/etc/puppetlabs/code/environments/production/manifests/site.pp```
 
-![image](https://github.com/Hayden9993/group-d/assets/125922692/79475af1-2ced-46eb-bf19-c008b1a5ce52)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/e36d26b3-2e16-46b8-926f-6eec6903a469)
  
-*Added nagios-nrpe-server package to all nodes*
+*Added nrpe module to all nodes*
+
+## Configuring nrpe module
