@@ -43,5 +43,5 @@ class nrpe::service {
 }
 ```
 
-
+##### setting up config.pp
 
