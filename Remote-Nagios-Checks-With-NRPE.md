@@ -67,5 +67,10 @@ file{ "/etc/nagios/nrpe.cfg":
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/62986781-75ed-4684-8e7b-ba0854960260)
 
+#### modifying the command[check_hda1] to command[check_sda1] as we dont have our root mounted to hda1 but instead to sda1
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/bb015929-abd7-4ac0-803c-b001a5ba64dd)
+
+
  
 
