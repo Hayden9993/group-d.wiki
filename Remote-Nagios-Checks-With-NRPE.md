@@ -30,7 +30,7 @@ class nrpe::install {
 
 ````
 
-##### setting up service.pp
+#### setting up service.pp
 ```
 class nrpe::service {
     service { "nagios-nrpe-server":
@@ -43,7 +43,7 @@ class nrpe::service {
 }
 ```
 
-##### setting up config.pp
+#### setting up config.pp
 ```
 class nrpe::config {
 
@@ -58,4 +58,9 @@ file{ "/etc/nagios/nrpe.cfg":
   }
 }
 ```
+
+### copying the nrpe config to the puppet nrpe module file
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/9359bcc9-69f5-4310-9078-3bc36b34758a)
+ 
 
