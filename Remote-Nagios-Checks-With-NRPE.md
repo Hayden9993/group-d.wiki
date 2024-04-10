@@ -8,4 +8,12 @@
  
 *Added nrpe module to all nodes*
 
+#### Creating nrpe module structure
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/30192a05-906b-49d7-ada7-bf0dfa47febd)
+
+#### Creating manifest files
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/468bbd86-c68d-44d5-901b-426072d07d35)
+
 ## Configuring nrpe module
