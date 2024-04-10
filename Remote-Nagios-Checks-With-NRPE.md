@@ -129,4 +129,6 @@ nagios_hostgroup{ "Remote-Disks":
         contact_groups => "admins",
         mode => "0444",
     }
+}
+
 ```
