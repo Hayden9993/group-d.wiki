@@ -30,7 +30,7 @@ class nrpe::install {
 
 ````
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/b49657fa-55ac-40f3-b2d7-562e13a07d4d)
+##### setting up service.pp
 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/af9c575a-8c5b-40ab-8c81-2df5c786ce0c)
 
-## Create service.pp to check if NRPE is running
