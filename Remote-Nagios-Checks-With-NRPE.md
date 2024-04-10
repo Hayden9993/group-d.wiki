@@ -130,5 +130,14 @@ nagios_hostgroup{ "Remote-Disks":
         mode => "0444",
     }
 }
-
 ```
+
+### changing values in nrpe.cfg to warn at 98% to test if it works
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/9b323eef-7819-4786-915a-f54366ad2773)
+ 
+*Seems to be working*
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c14053cd-357f-4c82-803a-d9a07f863dea)
+ 
+**Made sure to go back and change back to 20% and 10%**
