@@ -97,3 +97,6 @@ class nagios::install {
         }
 }
 ```
+
+### config.pp from Nagios module 
+```
