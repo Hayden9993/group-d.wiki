@@ -10,7 +10,7 @@
  
 ```
 class slack_notif{
-  include slack_notiff::install, slack_notif::config
+  include slack_notif::install, slack_notif::config
 }
 ```
  
