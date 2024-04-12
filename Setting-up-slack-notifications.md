@@ -39,6 +39,30 @@ class slack_notif::install {
 #### config.pp
   
 ```
+class slack_notif::config {
+
+file{ "/usr/lib/nagios/plugins/nagios.pl":
+    ensure => present,
+    source => "puppet:///modules/slack_notif/nagios.pl",
+    mode    => "0755",
+    owner =>  "nagios",
+    group =>  "nagios",
+    require => Class["slack_notif::install"],
+    notify  => Class["slack_notif::service"],
+  }
+}
+
+file{ "/etc/nagios-plugins/config/slack.cfg":
+    ensure => present,
+    source => "puppet:///modules/slack_notif/slack.cfg",
+    mode    => "0755",
+    owner =>  "nagios",
+    group =>  "nagios",
+    require => Class["slack_notif::install"],
+    notify  => Class["slack_notif::service"],
+  }
+}
+
 ```
 
 ### Setting up slack nagios plugin file 
