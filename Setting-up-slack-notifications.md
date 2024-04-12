@@ -21,6 +21,14 @@ class slack_notif{
 #### install.pp
  
 ```
+class slack_notif::install {
+  package{"libwww-perl":
+    ensure=>present,
+  }
+  package{"libcrypt-ssleay-perl":
+    ensure =>present,
+  }
+}
 ```
  
 #### service.pp
