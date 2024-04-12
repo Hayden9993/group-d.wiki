@@ -102,6 +102,7 @@ define command {
     nagios_contact { "slack":
         target => "/etc/nagios3/conf.d/ppt_contacts.cfg",
         alias => "Slack",
+        mode    => "0755",
         service_notification_period => "24x7",
         host_notification_period => "24x7",
         service_notification_options => "w,u,c,r",
@@ -119,6 +120,7 @@ define command {
     nagios_contactgroup { "slackgroup":
         target => "/etc/nagios3/conf.d/ppt_contactgroups.cfg",
         alias => "Slack channel",
+        mode    => "0755",
         members => "slack",
     }
 ```
