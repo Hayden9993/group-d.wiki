@@ -13,6 +13,9 @@
 #### init.pp
  
 ```
+class slack_notif{
+  include slack_notiff::install, slack_notif::service, slack_notif::config
+}
 ```
  
 #### install.pp
@@ -29,4 +32,18 @@
   
 ```
 ```
+
+### Setting up slack nagios plugin file 
+
+#### Downloaded file from ```https://raw.github.com/tinyspeck/services-examples/master/nagios.pl```
+
+#### Modifying file 
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1f5aef00-dcd9-4618-a8f2-e04dc7f920ed)
+
+#### Moving file to ```/etc/puppetlabs/code/modules/slack_notif/files```
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c04fa24d-8487-4d7a-89de-45ad6e5a5808)
+ 
+
  
