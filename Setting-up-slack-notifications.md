@@ -40,8 +40,8 @@ file{ "/usr/lib/nagios/plugins/nagios.pl":
     group =>  "nagios",
     require => Class["slack_notif::install"],
     notify  => Class["slack_notif::service"],
-  }
-}
+ }
+
 
 file{ "/etc/nagios-plugins/config/slack.cfg":
     ensure => present,
