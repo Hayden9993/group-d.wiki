@@ -78,6 +78,34 @@ domain and token obtained from manager
 #### Moving file to ```/etc/puppetlabs/code/modules/slack_notif/files```
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c04fa24d-8487-4d7a-89de-45ad6e5a5808)
+
+### Setting up slack.cfg file
+
+#### creating file in the files directory of the slack_notif module
+ 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/49ee69b8-71c6-400e-9a07-8d3e4edd4eee)
+ 
+#### Configuring the slack.cfg file
+ 
+```
+define command {
+  command_name notify-service-by-slack
+  command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=group-d -field \
+  HOSTALIAS="$HOSTNAME$" -field SERVICEDESC="$SERVICEDESC$" \
+    -field SERVICESTATE="$SERVICESTATE$" -field SERVICEOUTPUT="$SERVICEOUTPUT$" \
+    -field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+}
+
+define command {
+  command_name notify-host-by-slack
+  command_line /usr/lib/nagios/plugins/nagios.pl -field slack_channel=group-d -field \
+  HOSTALIAS="$HOSTNAME$" -field HOSTSTATE="$HOSTSTATE$" \
+    -field HOSTOUTPUT="$HOSTOUTPUT$" \
+    -field NOTIFICATIONTYPE="$NOTIFICATIONTYPE$"
+}
+```
+ 
+
  
 
  
