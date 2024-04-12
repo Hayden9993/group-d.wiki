@@ -41,6 +41,8 @@ class slack_notif{
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1f5aef00-dcd9-4618-a8f2-e04dc7f920ed)
 
+domain and token obtained from manager
+ 
 #### Moving file to ```/etc/puppetlabs/code/modules/slack_notif/files```
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c04fa24d-8487-4d7a-89de-45ad6e5a5808)
