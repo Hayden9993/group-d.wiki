@@ -39,7 +39,6 @@ file{ "/usr/lib/nagios/plugins/nagios.pl":
     owner =>  "nagios",
     group =>  "nagios",
     require => Class["slack_notif::install"],
-    notify  => Class["slack_notif::service"],
  }
 
 
@@ -50,7 +49,6 @@ file{ "/etc/nagios-plugins/config/slack.cfg":
     owner =>  "nagios",
     group =>  "nagios",
     require => Class["slack_notif::install"],
-    notify  => Class["slack_notif::service"],
   }
 }
 
