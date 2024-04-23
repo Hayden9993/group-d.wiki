@@ -158,4 +158,7 @@ define command {
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/a2d980a0-fb11-4826-864a-830e9718c244)
 
 
- 
+## One more example of notifications on my laptop 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/9a0365cc-8eda-4141-b682-97273d1457be)
+
