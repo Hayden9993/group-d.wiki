@@ -62,7 +62,7 @@ file{ "/etc/nagios-plugins/config/slack.cfg":
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1f5aef00-dcd9-4618-a8f2-e04dc7f920ed)
 
-domain and token obtained from manager
+domain and token obtained from slack
  
 #### Moving file to ```/etc/puppetlabs/code/modules/slack_notif/files```
  
@@ -125,7 +125,37 @@ define command {
     }
 ```
 
+## Add contact_groups => "slackgroup" to each nagios host in the config.pp file  
 
- 
+![image](https://github.com/Hayden9993/group-d/assets/64877434/9fd84f27-f037-4fb5-ae17-f1263a50c24b)
+
+## If wanting each service notified , we can add the same thing to the nagios_service 
+### Change admins to contact_groups        => 'slackgroup'
+```
+ nagios_service {"root_disk_check":
+        service_description => "Root Disk Space",
+        hostgroup_name => "Remote-Disks",
+        target => "/etc/nagios3/conf.d/ppt_services.cfg",
+        check_command => "check_nrpe!check_sda1",
+        max_check_attempts => 3,
+        retry_check_interval => 1,
+        normal_check_interval => 5,
+        check_period => "24x7",
+        notification_interval => 30,
+        notification_period => "24x7",
+        notification_options => "w,u,c",
+        contact_groups => "slackgroup",
+        mode => "0444",
+```
+
+## Restart nagios and test 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/4a268ce5-1731-4331-a62a-67cb11a5664d)
+
+
+## Notifications check on slack
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/a2d980a0-fb11-4826-864a-830e9718c244)
+
 
  
