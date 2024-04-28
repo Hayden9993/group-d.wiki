@@ -31,4 +31,7 @@ puppet-lint /etc/puppetlabs/code/modules/ntp_service/manifests/init.pp
 # Test/apply puppet config
 ```
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+
+# or use alias to perform the same command
+test_puppet_agent
 ```
