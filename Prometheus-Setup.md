@@ -16,3 +16,9 @@ wget https://github.com/prometheus/node_exporter/releases/download/v1.8.0/node_e
 mkdir node_exporter
 tar xvfz node_exporter-1.8.0.linux-amd64.tar.gz -C node_exporter
 ```
+
+#### Running Node Exporter
+```
+./node_exporter
+```
+
