@@ -40,5 +40,10 @@ php7.4-xml php7.4-intl php7.4-json php7.4-imagick php7.4-
 zip php7.4-mysql php7.4-curl
 ```
 
+### Confirming after install that php7.4 is default
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/2d3a92c7-47fc-4870-960d-96382c8d19a1)
+
+
 
 
