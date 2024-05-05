@@ -8,6 +8,8 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/165e37df-44c3-491d-bcd4-0cba04fb57f3)
 
+## On app-d machine
+
 ### Adding app-d to hosts on db server
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1085b5fa-b84f-41f5-8df1-9d2275c930c5)
