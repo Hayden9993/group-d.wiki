@@ -22,3 +22,11 @@ tar xvfz node_exporter-1.8.0.linux-amd64.tar.gz -C node_exporter
 ./node_exporter
 ```
 
+#### Modify config prometheus config at ```~/prometheus/prometheus.yml```
+  
+Add This Line under the **scrape_config** section
+```
+- job_name: ’node’
+  static_configs:
+  - targets: [’localhost:9100’]
+```
