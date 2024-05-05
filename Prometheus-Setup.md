@@ -17,9 +17,9 @@ mkdir node_exporter
 tar xvfz node_exporter-1.8.0.linux-amd64.tar.gz -C node_exporter
 ```
 
-#### Running Node Exporter
+#### Running Node Exporter in background
 ```
-./node_exporter
+./node_exporter &
 ```
 
 #### Modify config prometheus config at ```~/prometheus/prometheus.yml```
