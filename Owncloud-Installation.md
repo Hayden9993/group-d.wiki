@@ -25,7 +25,7 @@ sudo mysql -u owncloud -h db-d -p
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/03c7dcb6-32b8-43c2-906f-bcda21166cf8)
 
-## Installing prerequisite packages on app-d
+## Installing php and prerequisite packages on app-d
 
 ### adding custom php apt repository
 ```
@@ -43,6 +43,20 @@ zip php7.4-mysql php7.4-curl
 ### Confirming after install that php7.4 is default
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/2d3a92c7-47fc-4870-960d-96382c8d19a1)
+
+## Configuring Apache Firewall
+
+### install apache2
+```
+sudo apt install apache2
+```
+
+### adjusting firewall to allow web traffic
+```
+sudo ufw allow "Apache Full"
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/8959bdea-23c2-41ac-987d-b89cf41e76b6)
 
 
 
