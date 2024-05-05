@@ -18,4 +18,4 @@ sudo iptables -I INPUT -p tcp --dport 1022 -j ACCEPT
 ```
 sudo do-release-upgrade
 ```
-_Say yes to all prompts_
+_Say yes to all prompts except for where it asks to choose between old and new files on the system, for these ones choose N (use old file)_
