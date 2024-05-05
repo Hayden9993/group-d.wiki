@@ -30,3 +30,8 @@ Add This Line under the **scrape_config** section
   static_configs:
   - targets: [’localhost:9100’]
 ```
+
+#### Running prometheus again with Node Exporter active
+```
+./prometheus --config.file=prometheus.yml
+```
