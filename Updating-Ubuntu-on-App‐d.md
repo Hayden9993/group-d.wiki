@@ -13,3 +13,9 @@ sudo reboot
 ```
 sudo iptables -I INPUT -p tcp --dport 1022 -j ACCEPT
 ```
+
+#### Commencing update
+```
+sudo do-release-upgrade
+```
+_Say yes to all prompts_
