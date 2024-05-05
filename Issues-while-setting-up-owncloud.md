@@ -1,0 +1,9 @@
+### On the app vm, error while connecting to the Mariadb server
+
+ ![image](https://github.com/Hayden9993/group-d/assets/64877434/e29c35be-86ae-48a0-a04a-ba68ec63c187)
+
+### Solution!
+
+#### The name of the app vm is wrong in the database
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/759e371c-0a72-4134-96f5-480ddcbf9273)
