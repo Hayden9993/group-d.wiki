@@ -2,8 +2,12 @@
 
  ![image](https://github.com/Hayden9993/group-d/assets/64877434/e29c35be-86ae-48a0-a04a-ba68ec63c187)
 
-### Solution!
+### Expected Solution!
 
 #### The name of the app vm is wrong in the database
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/759e371c-0a72-4134-96f5-480ddcbf9273)
+
+### Still not working 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/4e304468-8dcb-4414-8587-466e4081a259)
