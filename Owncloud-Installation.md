@@ -4,4 +4,9 @@
 
 ### Creating database
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/bad15785-4e47-4f89-846d-5c5a96c6e332)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/165e37df-44c3-491d-bcd4-0cba04fb57f3)
+
+### Adding app-d to hosts on db server
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1085b5fa-b84f-41f5-8df1-9d2275c930c5)
+
