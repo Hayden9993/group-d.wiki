@@ -19,3 +19,9 @@ sudo iptables -I INPUT -p tcp --dport 1022 -j ACCEPT
 sudo do-release-upgrade
 ```
 _Say yes to all prompts except for where it asks to choose between old and new files on the system, for these ones choose N (use old file)_
+  
+_When this prompt appears:_
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c4f6cf2f-e7a0-45e7-8d62-e182888aeea9)
+  
+_Make sure to select the highlighted option in the image or ssh could fail to work_
