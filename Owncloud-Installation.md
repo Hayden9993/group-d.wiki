@@ -57,6 +57,8 @@ sudo ufw allow "Apache Full"
 ```
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/8959bdea-23c2-41ac-987d-b89cf41e76b6)
+  
+_Restart apache service after changing ```sudo systemctl restart apache2```_
 
 
 
