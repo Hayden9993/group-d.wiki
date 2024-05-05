@@ -25,3 +25,7 @@ _When this prompt appears:_
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c4f6cf2f-e7a0-45e7-8d62-e182888aeea9)
   
 _Make sure to select the highlighted option in the image or ssh could fail to work_
+  
+After restarting and reconnecting to the machine you should see the newly upgraded ubuntu version.
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/80f9b304-105f-4e91-9601-62ca4fb8afd8)
