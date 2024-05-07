@@ -60,6 +60,117 @@ sudo ufw allow "Apache Full"
   
 _Restart apache service after changing ```sudo systemctl restart apache2```_
 
+### Adding ownCloud server package to host repository in app-d
+```
+echo 'deb https://download.opensuse.org/repositories/isv:/ownCloud:/server:/10.14.0/Ubuntu_20.04/ /' | sudo tee /etc/apt/sources.list.d/isv:ownCloud:server:10.14.0.list
+
+sudo curl -fsSL https://download.opensuse.org/repositories/isv:ownCloud:server:10.14.0/Ubuntu_20.04/Release.key | gpg --dearmor 
+| sudo tee /etc/apt/trusted.gpg.d/isv_ownCloud_server_10.14.0.gpg >/dev/null
+```
+```
+sudo apt update
+sudo apt install owncloud-complete-files
+```
+
+### Creating puppet module for owncloud in management server
+```
+sudo mkdir /etc/puppetlabs/code/modules/owncloud
+cd /etc/puppetlabs/code/modules/owncloud
+sudo mkdir /etc/puppetlabs/code/modules/owncloud/manifests
+```
+#### creating manifests files
+```
+sudo touch /etc/puppetlabs/code/modules/owncloud/manifests/init.pp
+sudo touch /etc/puppetlabs/code/modules/owncloud/manifests/install.pp
+sudo touch /etc/puppetlabs/code/modules/owncloud/manifests/dbconfig.pp
+sudo touch /etc/puppetlabs/code/modules/owncloud/manifests/apache.pp
+```
+* inside init.pp file
+```
+
+class owncloud {
+  include owncloud::install,owncloud::apache,owncloud::dbconfig
+}
+```
+
+* inside install.pp file 
+```
+class owncloud::install {
+
+  # Install Owncloud package(s)
+  package { 'owncloud-complete-files' :
+    ensure => present,
+  }
+
+}
+```
 
 
+* adding owncloud in site.pp file 
 
+![image](https://github.com/Hayden9993/group-d/assets/64877434/c32ad3f5-5b45-4b6a-bc7a-e028c2b52e37)
+
+* apply and test app server
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/aee06a02-95f1-4a94-91d6-c70bc07bf07f)
+
+* inside apache.pp file
+```
+
+class owncloud::apache {
+
+  # Define virtual host for Owncloud
+  file { 'owncloud.conf':
+    path   => '/etc/apache2/sites-available/owncloud.conf',
+    ensure => present,
+    owner  => 'root',
+    group  => 'root',
+    mode   => '0644',
+    content => "
+<VirtualHost *:80>
+ServerName app-d
+DirectoryIndex index.php index.html
+DocumentRoot /var/www/owncloud
+<Directory /var/www/owncloud>
+  Options +FollowSymlinks -Indexes
+  AllowOverride All
+  Require all granted
+
+  <IfModule mod_dav.c>
+    Dav off
+  </IfModule>
+
+  SetEnv HOME /var/www/owncloud
+  SetEnv HTTP_HOME /var/www/owncloud
+</Directory>
+</VirtualHost>
+",
+  }
+
+ # Add sed command to replace html with owncloud in 000-default.conf
+  exec { 'replace_html_with_owncloud':
+    command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/000-default.conf",
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+  # Enable owncloud site
+  exec { 'enable_owncloud_site':
+    command     => 'sudo a2ensite owncloud',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['restart_apache_service'],
+  }
+
+  # Restart Apache service when necessary
+  exec { 'restart_apache_service':
+    command     => 'sudo systemctl restart apache2',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+
+}
+```
+
+* test app server ``` sudo /opt/puppetlabs/puppet/bin/puppet agent --test``` and restart apache2 ```sudo systemctl restart apache2```
