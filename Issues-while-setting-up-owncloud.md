@@ -11,3 +11,9 @@
 ### Still not working 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/4e304468-8dcb-4414-8587-466e4081a259)
+
+
+### got the default page when try logging in 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/820ee25b-2a1d-401c-88d2-252989105b29)
+
