@@ -174,3 +174,11 @@ DocumentRoot /var/www/owncloud
 ```
 
 * test app server ``` sudo /opt/puppetlabs/puppet/bin/puppet agent --test``` and restart apache2 ```sudo systemctl restart apache2```
+#### got error while trying logging in 
+
+* Connect using public ip address of app server 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/62edf6e5-4a33-4a74-a25b-369daefcb3c4)
+
+
+
