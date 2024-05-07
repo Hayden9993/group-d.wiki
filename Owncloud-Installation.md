@@ -175,6 +175,9 @@ DocumentRoot /var/www/owncloud
 
 * test app server ``` sudo /opt/puppetlabs/puppet/bin/puppet agent --test``` and restart apache2 ```sudo systemctl restart apache2```
 #### got error while trying logging in 
+issue - https://github.com/Hayden9993/group-d/wiki/Issues-while-setting-up-owncloud
+
+* after some troubleshooting got it working 
 
 * Connect using public ip address of app server 
 
