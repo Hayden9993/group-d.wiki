@@ -17,3 +17,22 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/820ee25b-2a1d-401c-88d2-252989105b29)
 
+### solution!
+
+* Enable the ownCloud Site
+```
+sudo a2ensite owncloud.conf
+```
+
+* Disable the Default Site
+```
+sudo a2dissite 000-default.conf
+```
+* Restart apache2 again
+```
+sudo systemctl restart apache2
+```
+
+
+
+
