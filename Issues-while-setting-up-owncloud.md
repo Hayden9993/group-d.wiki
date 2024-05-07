@@ -33,6 +33,9 @@ sudo a2dissite 000-default.conf
 sudo systemctl restart apache2
 ```
 
+### got error while creating account
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/115626a1-a543-47eb-89b1-4e0b2e7f8c42)
 
 
 
