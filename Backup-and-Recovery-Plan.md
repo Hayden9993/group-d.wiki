@@ -17,6 +17,6 @@
 
 ### Puppet config backup **On mgmt server**
   
-- every 8 hours 
+- local backup to backup server every 8 hours 
 - cron job running rsync command
 - incremental
