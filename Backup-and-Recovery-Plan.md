@@ -11,7 +11,7 @@
 ### Database Backup **On db server**
   
 - full backup once a week onsite and offsite (using mariadb-dump)
-- differential backups every hour using mariabackup Hot backups 
+- differential backups every hour by copying the binary logs
 - Info on [Mariadb backups](https://mariadb.com/kb/en/mariadb-backups-overview-for-sql-server-users/#hot-backups-mariabackup)
 - Use scp to copy local backup to offsite (**scp is prefered as it uses port 22 so we dont have to open any new ports**)  
 
@@ -25,8 +25,9 @@
   
 ### Database Backup
 
-#### Onsite
-
-#### Offsite
+- Restore from most recent dump (execute the sql statements)
+- [Restoring Binary Log](https://mariadb.com/kb/en/using-mariadb-binlog/) ```mariadb-binlog binlog-filenames | mysql -u root -p```
 
 ### Puppet config
+
+- Copy the files over
