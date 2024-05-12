@@ -31,3 +31,10 @@
 ### Puppet config
 
 - Copy the files over
+
+## Potential Threats
+
+- User Error, Issues caused by either administrators while working on a system (e.g rm -rfd /. instead of ./)
+- Data corruption (e.g packets getting corrupted and delivering broken data to puppet clients, breaking their config)
+- malicious database usage (sql injection attack forcing tables to be dropped)
+- Outside attacker gaining access to a machine requiring us to reset the machine and patch the vunerability
