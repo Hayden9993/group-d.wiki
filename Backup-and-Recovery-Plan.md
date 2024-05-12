@@ -20,3 +20,13 @@
 - local backup to backup server every 8 hours 
 - cron job running rsync command
 - incremental
+
+## Restoring Backups
+  
+### Database Backup
+
+#### Onsite
+
+#### Offsite
+
+### Puppet config
