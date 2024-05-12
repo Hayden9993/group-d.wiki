@@ -2,13 +2,20 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/6ef5cf07-db86-40ef-813c-15fbab31a43d)
 
-
+  
 ### Things to backup
-
+  
 - Database
 - Puppet Config
-
+  
 ### Database Backup **On db server**
-
-
+  
+- full backup once a week onsite and offsite (using mariadb-dump)
+- differential backups every hour using mariabackup Hot backups 
+- Info on [Mariadb backups](https://mariadb.com/kb/en/mariadb-backups-overview-for-sql-server-users/#hot-backups-mariabackup)
+  
 ### Puppet config backup **On mgmt server**
+  
+- every 8 hours 
+- cron job running rsync command
+- incremental
