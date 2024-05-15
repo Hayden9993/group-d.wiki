@@ -37,5 +37,8 @@ sudo systemctl restart apache2
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/115626a1-a543-47eb-89b1-4e0b2e7f8c42)
 
+# Solution!
+Solved by changing the mariadb host to 10.0.2.6 from app-d and we successfully create an account and able to login
+
 
 
