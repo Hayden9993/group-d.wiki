@@ -172,6 +172,46 @@ DocumentRoot /var/www/owncloud
 
 }
 ```
+* inside dbconfig.pp file
+```
+class owncloud::dbconfig {
+ 
+  # Ensure transaction-isolation level is set and performance_schema is on
+  exec { 'configure_mysql_settings':
+    command     => "sudo sed -i '/\\[mysqld\\]/atransaction-isolation = READ-COMMITTED\\nperformance_schema = on' /etc/mysql/mariadb.conf.d/50-server.cnf",
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['restart_mysql_service'],
+  }
+ 
+  # Start MariaDB service
+  exec { 'start_mysql_service':
+    command     => 'sudo systemctl start mariadb',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['configure_owncloud_database'],
+  }
+ 
+# config using the db-d host name
+exec { 'configure_owncloud_database':
+  command     => "mysql -u root -e \"CREATE DATABASE IF NOT EXISTS owncloud; \
+                  CREATE USER IF NOT EXISTS 'owncloud'@'db-d' IDENTIFIED BY 'password_here'; \
+                  GRANT ALL PRIVILEGES ON owncloud.* TO 'owncloud'@'db-d' WITH GRANT OPTION; \
+                  FLUSH PRIVILEGES;\"",
+  path        => '/usr/bin:/usr/sbin:/bin',
+  refreshonly => true,
+}
+ 
+ 
+  # Restart MariaDB service when necessary
+  exec { 'restart_mysql_service':
+    command     => 'sudo systemctl restart mariadb',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+ 
+}
+```
 
 * test app server ``` sudo /opt/puppetlabs/puppet/bin/puppet agent --test``` and restart apache2 ```sudo systemctl restart apache2```
 #### got error while trying logging in 
