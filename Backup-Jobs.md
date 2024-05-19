@@ -10,8 +10,12 @@
 
 ### Generate ssh keys on all vms
 
-```ssh_keygen```
+```
+ssh_keygen
+```
 
 ### copy ssh public key to remote backup server
 
-```cat id_rsa.pub | ssh group-d@20.211.153.89 'cat >> ~/.ssh/authorized_keys'```
+```
+cat id_rsa.pub | ssh group-d@20.211.153.89 'cat >> ~/.ssh/authorized_keys'
+```
