@@ -69,4 +69,12 @@ class backup::install {
 ##### config.pp
 
 ```
+class backup::config{
+  cron { "backup_script":
+    command => "puppet:///modules/backup/backup_script.sh",
+    user => "root",
+    hour => "*/6",
+    minute => 0,
+  }
+}
 ```
