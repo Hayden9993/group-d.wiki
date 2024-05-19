@@ -59,6 +59,11 @@ class backup {
 ##### install.pp
 
 ```
+class backup::install {
+  package{ "rsync":
+    ensure=>present,
+  }
+}
 ```
 
 ##### config.pp
