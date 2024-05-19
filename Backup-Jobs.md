@@ -70,11 +70,20 @@ class backup::install {
 
 ```
 class backup::config{
+  file { "/home/group-d/backup_script.sh":
+    ensure => present,
+    source => "puppet:///modules/backup/backup_script.sh",
+    mode => "0774",
+    owner => "root",
+    group => "root",
+  }
+
   cron { "backup_script":
-    command => "puppet:///modules/backup/backup_script.sh",
+    command => "/home/group-d/backup_script.sh",
     user => "root",
     hour => "*/6",
     minute => 0,
+    require => Class[backup::install],
   }
 }
 ```
@@ -83,3 +92,6 @@ class backup::config{
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/9a3c3638-edf4-45b3-880c-d668978eaf6f)
   
+### View crontab to check if the configuration was successful
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/cd6f18f4-dedb-485d-9f2b-51bc3095a5c5)
