@@ -46,7 +46,22 @@ echo "Backup Process Finished"
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/53190c35-2f28-45ff-94c8-6db341e05bd6)
   
-##### Creating Manifests
+#### Creating Manifests
 
+##### init.pp
 
+```
+class backup {
+  include backup::install, backup::config
+}
+```
 
+##### install.pp
+
+```
+```
+
+##### config.pp
+
+```
+```
