@@ -78,3 +78,8 @@ class backup::config{
   }
 }
 ```
+
+### Add backup module to mgmt node in site.pp file
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/9a3c3638-edf4-45b3-880c-d668978eaf6f)
+  
