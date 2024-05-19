@@ -19,3 +19,34 @@ ssh_keygen
 ```
 cat id_rsa.pub | ssh group-d@20.211.153.89 'cat >> ~/.ssh/authorized_keys'
 ```
+
+### Create Backup script
+
+```
+#!/bin/bash
+echo "Backup Process Started"
+echo "Backing up to remote server"
+rsync -a /etc/puppetlabs/code group-d@20.211.153.89:mgmt
+echo "Backing up to local server"
+rsync -a /etc/puppetlabs/code group-d@10.2.0.5:mgmt
+echo "Backup Process Finished"
+~
+
+```
+
+### Make puppet Module for distributing script
+
+##### Creating Module File structure
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/caca8b0b-0186-4ec8-9138-c9465b146321)
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1f70df14-6582-48bc-968a-0c4183189bd9)
+  
+##### Moving script into files directory
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/53190c35-2f28-45ff-94c8-6db341e05bd6)
+  
+##### Creating Manifests
+
+
+
