@@ -4,7 +4,7 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/4ddd8ef1-c1d0-44c7-9d76-54eab3518c13)
 
-### Creating database
+### Creating database user and applying privleges
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/165e37df-44c3-491d-bcd4-0cba04fb57f3)
 
