@@ -15,7 +15,7 @@ cat id_rsa.pub | ssh group-d@10.2.0.5 'cat >> ~/.ssh/authorized_keys'
 cat id_rsa.pub | ssh group-d@10.2.0.7 'cat >> ~/.ssh/authorized_keys'
 ```
 
-### setting db-d and backup-b ssh password authentication to no
+### setting db-d and backup-b ssh password authentication to no @ ```/etc/ssh/ssh_config```
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/37362744-0130-409e-86d7-b130f9589762)
 
