@@ -18,6 +18,11 @@ cat id_rsa.pub | ssh group-d@10.2.0.7 'cat >> ~/.ssh/authorized_keys'
 ### setting db-d and backup-b ssh password authentication to no @ ```/etc/ssh/ssh_config```
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/37362744-0130-409e-86d7-b130f9589762)
+  
+#### and @ ```/etc/ssh/sshd_config```
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/6219de2d-8fd5-48d5-afec-9129de22e28d)
+
 
 ### Modifying the backup_script file in the backup module on mgmt machine
   
