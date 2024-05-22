@@ -27,13 +27,19 @@ Added the following line
 ssh group-d@10.2.0.7 "mysqldump -u backup -pP@ssw0rdP@ssw0rd --all-databases --add-drop-table | ssh group-d@10.2.0.5 'cat > db/db-backup.sql'"
 ```
   
-Modified the existing code to run from backup server
+Modified the existing code to run from backup server and only backup to local server
   
 ```
 ssh group-d@10.2.0.4 "rsync -a /etc/puppetlabs/code group-d@10.2.0.5:mgmt"
 ```
+
+change to site.pp to include backup only on backup server
   
-Full backup_script
+![image](https://github.com/Hayden9993/group-d/assets/125922692/d1276e28-9ec0-482e-a076-58cbfe86e6e8)
+    
+_No longer an include backup statement under mgmt_
+  
+Full changed backup_script
 ```
 #!/bin/bash
 echo "Backup Process Started"
@@ -44,3 +50,5 @@ echo "Backing up database"
 ssh group-d@10.2.0.7 "mysqldump -u backup -pP@ssw0rdP@ssw0rd --all-databases --add-drop-table | ssh group-d@10.2.0.5 'cat > db/db-backup.sql'"
 echo "Finished backing up database"
 ```
+
+
