@@ -21,19 +21,19 @@ cat id_rsa.pub | ssh group-d@10.2.0.7 'cat >> ~/.ssh/authorized_keys'
 
 ### Modifying the backup_script file in the backup module on mgmt machine
   
-####Added the following line
+#### Added the following line
   
 ```
 ssh group-d@10.2.0.7 "mysqldump -u backup -pP@ssw0rdP@ssw0rd --all-databases --add-drop-table | ssh group-d@10.2.0.5 'cat > db/db-backup.sql'"
 ```
   
-####Modified the existing code to run from backup server and only backup to local server
+#### Modified the existing code to run from backup server and only backup to local server
   
 ```
 ssh group-d@10.2.0.4 "rsync -a /etc/puppetlabs/code group-d@10.2.0.5:mgmt"
 ```
 
-####Backing up the local backup to the remote server
+#### Backing up the local backup to the remote server
 ```
 echo "Syncing changes to remote server"
 echo "Syncing app directory"
@@ -47,7 +47,7 @@ scp backup group-d@20.211.153.89:backup
 echo "Finished Syncing Process"
 ```
 
-####change to site.pp to include backup only on backup server
+#### Change to site.pp to include backup only on backup server
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/d1276e28-9ec0-482e-a076-58cbfe86e6e8)
     
