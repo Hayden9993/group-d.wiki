@@ -4,4 +4,4 @@
 
 ### Changing puppet config to set user and group of file and cron job to group-d instead of root 
 
-![image](https://github.com/Hayden9993/group-d/assets/125922692/fdd4de74-c50b-4635-8f4b-0c873c4875fd)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/833546af-a205-4b7b-ae98-165f3987fb5c)
