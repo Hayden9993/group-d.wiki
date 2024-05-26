@@ -42,13 +42,13 @@ ssh group-d@10.2.0.4 "rsync -a /etc/puppetlabs/code group-d@10.2.0.5:mgmt"
 ```
 echo "Syncing changes to remote server"
 echo "Syncing app directory"
-scp -rp app group-d@20.211.153.89:app
+scp -rp app group-d@20.211.153.89:~
 echo "Syncing db directory"
-scp -rp db group-d@20.211.153.89:db
+scp -rp db group-d@20.211.153.89:~
 echo "Syncing mgmt directory"
-scp -rp mgmt group-d@20.211.153.89:mgmt
+scp -rp mgmt group-d@20.211.153.89:~
 echo "Syncing backup directory"
-scp -rp backup group-d@20.211.153.89:backup
+scp -rp backup group-d@20.211.153.89:~
 echo "Finished Syncing Process"
 ```
 
@@ -70,13 +70,13 @@ ssh group-d@10.2.0.7 "mysqldump -u backup -pP@ssw0rdP@ssw0rd --all-databases --a
 echo "Finished backing up database"
 echo "Syncing changes to remote server"
 echo "Syncing app directory"
-scp -rp app group-d@20.211.153.89:app
+scp -rp app group-d@20.211.153.89:~
 echo "Syncing db directory"
-scp -rp db group-d@20.211.153.89:db
+scp -rp db group-d@20.211.153.89:~
 echo "Syncing mgmt directory"
-scp -rp mgmt group-d@20.211.153.89:mgmt
+scp -rp mgmt group-d@20.211.153.89:~
 echo "Syncing backup directory"
-scp -rp backup group-d@20.211.153.89:backup
+scp -rp backup group-d@20.211.153.89:~
 echo "Finished Syncing Process"
 echo "Backup process finished"
 ```
