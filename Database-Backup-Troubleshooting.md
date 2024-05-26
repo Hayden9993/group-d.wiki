@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/855997a1-7e09-4b52-8ee9-c4545244b7de)
 
-### Changing puppet config to set user and group of file and cron job to group-d instead of root 
+#### Changing puppet config to set user and group of file and cron job to group-d instead of root 
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/833546af-a205-4b7b-ae98-165f3987fb5c)
   
@@ -12,6 +12,6 @@
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/e386473d-f925-4917-9648-c9cac62f69c7)
   
-Added a trailing slash after the directories
+#### Added -rp flags to command to recurse through the directory and maintain important data on modification times etc
   
-![image](https://github.com/Hayden9993/group-d/assets/125922692/d43458a0-0738-4d77-aef0-0a0a31a10e29)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/7df102ce-b15b-4939-95e1-d4e2e035f763)
