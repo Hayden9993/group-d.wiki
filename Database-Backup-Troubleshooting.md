@@ -15,3 +15,9 @@
 #### Added -rp flags to command to recurse through the directory and maintain important data on modification times etc
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/7df102ce-b15b-4939-95e1-d4e2e035f763)
+  
+---
+
+#### After making these fixes the backup successfully runs
+    
+![image](https://github.com/Hayden9993/group-d/assets/125922692/6c07309c-41c6-4f51-bbbe-3d19b3e2cb23)
