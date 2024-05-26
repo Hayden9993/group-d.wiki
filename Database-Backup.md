@@ -81,4 +81,11 @@ echo "Finished Syncing Process"
 echo "Backup process finished"
 ```
 
+### Testing backup script to ensure backup is successful
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/b4b569bf-b358-4792-9226-bbdb3b3a5af5)
+  
+  
+
+
 
