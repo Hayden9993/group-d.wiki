@@ -37,3 +37,8 @@ else
     echo "Something went wrong while copying dump to 10.2.0.7" >> restorelog.txt
 fi
 ```
+ 
+#### This creates a file at the pwd called restorelog.txt 
+  
+_Use shift+g to skip to bottom of file in vim and gg to jump to top_
+  
