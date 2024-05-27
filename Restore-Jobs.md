@@ -22,10 +22,10 @@ if [ $? -eq 0 ]; then
     echo -e "\n\n\n" >> restorelog.txt
     ssh 10.2.0.7 "mysql -vu backup -pP@ssw0rdP@ssw0rd < db-backup.sql" >> restorelog.txt
     echo -e "\n\n\n" >> restorelog.txt
-    if [$? -eq 0]; then
+    if [ $? -eq 0 ]; then
         echo "Restoration complete!" >> restorelog.txt
         ssh 10.2.0.7 "rm db-backup.sql"
-        if [$? -eq 0]; then
+        if [ $? -eq 0 ]; then
             echo "Backup dump cleaned from db server" >> restorelog.txt
         else
             echo "Failed to clean backup dump from db server" >> restorelog.txt
