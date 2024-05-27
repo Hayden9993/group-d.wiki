@@ -15,7 +15,7 @@ _Run on backup server_
 
 echo "Starting db restoration process" > restorelog.txt
 scp -p ~/db/db-backup.sql 10.2.0.7:~
-if [$? -eq 0]; then
+if [ $? -eq 0 ]; then
     echo "Copied db-backup to db server from backup server" >> restorelog.txt
     echo "Starting Restoration" >> restorelog.txt
     echo "Skip to bottom to ignore sql data" >> restorelog.txt
