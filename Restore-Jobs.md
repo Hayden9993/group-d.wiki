@@ -13,12 +13,27 @@ _Run on backup server_
 ```
 #!/bin/bash
 
-echo "Starting db restoration process" >> backuplog.txt
+echo "Starting db restoration process" > restorelog.txt
 scp -p ~/db/db-backup.sql 10.2.0.7:~
-echo "Copied db-backup to db server from backup server" >> backuplog.txt
-echo "Starting Restoration" >> backuplog.txt
-ssh 10.2.0.7 "mysql -vu backup -pP@ssw0rdP@ssw0rd < db-backup.sql" >> backuplog.txt
-echo "Restoration complete!" >> backuplog.txt
-ssh 10.2.0.7 "rm db-backup.sql"
-echo "Backup dump cleaned from db server" >> backuplog.txt
+if [$? -eq 0]; then
+    echo "Copied db-backup to db server from backup server" >> restorelog.txt
+    echo "Starting Restoration" >> backuplog.txt
+    echo "Skip to bottom to ignore sql data" >> backuplog.txt
+    echo -e "\n\n\n"
+    ssh 10.2.0.7 "mysql -vu backup -pP@ssw0rdP@ssw0rd < db-backup.sql" >> restorelog.txt
+    echo -e "\n\n\n"
+    if [$? -eq 0]; then
+        echo "Restoration complete!" >> restorelog.txt
+        ssh 10.2.0.7 "rm db-backup.sql"
+        if [$? -eq 0]; then
+            echo "Backup dump cleaned from db server" >> restorelog.txt
+        else
+            echo "Failed to clean backup dump from db server" >> restorelog.txt
+        fi
+    else
+        echo "Something went wrong while restoring backup on db server" >> restorelog.txt
+    fi
+else
+    echo "Something went wrong while copying dump to 10.2.0.7" >> restorelog.txt
+fi
 ```
