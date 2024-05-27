@@ -1,5 +1,15 @@
 1. Setting Up Bacula Using a Puppet Module
 
+### Installing bacula on puppet master
+```
+sudo apt-get install bacula-server bacula-client
+```
+
+### Created modules for bacula
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/d81d998e-befb-41b7-9178-d10353361e78)
+
+
 
 
 
