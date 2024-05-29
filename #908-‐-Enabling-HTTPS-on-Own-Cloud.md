@@ -1,1 +1,80 @@
-test
+#### Enabling SSL
+
+```
+sudo a2enmod ssl
+sudo systemctl restart apache2
+```
+
+#### Creating the SSL Certificate
+
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt 
+```
+![image](https://github.com/Hayden9993/group-d/assets/125922692/8efe0e00-53dd-4fb7-b416-1b74d57f3ef1)
+  
+_Image above shows what fields need to be when requested after entering the command_
+  
+### Modifying owncloud puppet module apache.pp manifest
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/3c7fec41-c8aa-4a62-8b64-f5e721633358)
+  
+#### New apache.pp manifest file
+  
+```
+class owncloud::apache {
+
+  # Define virtual host for Owncloud
+  file { 'owncloud.conf':
+    path   => '/etc/apache2/sites-available/owncloud.conf',
+    ensure => present,
+    owner  => 'root',
+    group  => 'root',
+    mode   => '0644',
+    content => "
+<VirtualHost *:443>
+ServerName app-d
+DirectoryIndex index.php index.html
+DocumentRoot /var/www/owncloud
+SSLEngine on
+SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt
+SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
+<Directory /var/www/owncloud>
+  Options +FollowSymlinks -Indexes
+  AllowOverride All
+  Require all granted
+
+  <IfModule mod_dav.c>
+ Dav off
+  </IfModule>
+
+  SetEnv HOME /var/www/owncloud
+  SetEnv HTTP_HOME /var/www/owncloud
+</Directory>
+</VirtualHost>
+",
+  }
+
+ # Add sed command to replace html with owncloud in 000-default.conf
+  exec { 'replace_html_with_owncloud':
+    command     => "sudo sed -i 's#html#owncloud#' /etc/apache2/sites-available/000-default.conf",
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+
+  # Enable owncloud site
+  exec { 'enable_owncloud_site':
+    command     => 'sudo a2ensite owncloud',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+    notify      => Exec['restart_apache_service'],
+  }
+
+  # Restart Apache service when necessary
+  exec { 'restart_apache_service':
+    command     => 'sudo systemctl restart apache2',
+    path        => '/usr/bin:/usr/sbin:/bin',
+    refreshonly => true,
+  }
+}
+```
+  
