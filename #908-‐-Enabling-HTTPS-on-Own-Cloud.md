@@ -10,7 +10,8 @@ sudo systemctl restart apache2
 ```
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt 
 ```
-![image](https://github.com/Hayden9993/group-d/assets/125922692/ff585d3a-095e-4d05-8fa1-b7cd0aa8bc9e)
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/4cbc5b15-ea34-40b4-adb3-1eabf803defc)  
   
 _Image above shows what fields need to be when requested after entering the command_
   
@@ -94,3 +95,5 @@ sudo a2ensite owncloud.conf
 sudo systemctl reload apache2
 ```
   
+![image](https://github.com/Hayden9993/group-d/assets/125922692/182d4a4b-52c7-4800-acfe-0947e320586a)
+
