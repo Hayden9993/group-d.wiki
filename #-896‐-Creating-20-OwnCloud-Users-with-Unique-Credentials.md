@@ -27,4 +27,14 @@ do
 done
 ```
 
+* Run the script and check if the users created
+``` ./add_users.sh ```
+
+
+### Users creation successful on Owncloud
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/dc39aaa3-746a-4b94-b808-8fd4b4dd20ed)
+
+
+
 
