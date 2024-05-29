@@ -94,6 +94,8 @@ SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
 sudo a2ensite owncloud.conf
 sudo systemctl reload apache2
 ```
-  
+
+### Working https   
+
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/182d4a4b-52c7-4800-acfe-0947e320586a)
 
