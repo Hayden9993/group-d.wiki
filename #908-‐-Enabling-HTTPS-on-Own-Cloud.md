@@ -11,7 +11,7 @@ sudo systemctl restart apache2
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt 
 ```
   
-![image](https://github.com/Hayden9993/group-d/assets/125922692/4cbc5b15-ea34-40b4-adb3-1eabf803defc)  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/8bda99d9-b08a-4671-90eb-2334312af7a6)
   
 _Image above shows what fields need to be when requested after entering the command_
   
