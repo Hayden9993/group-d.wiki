@@ -16,8 +16,12 @@ _Image above shows what fields need to be when requested after entering the comm
   
 ### Modifying owncloud puppet module apache.pp manifest
   
+##### use ssl cert and key
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/3c7fec41-c8aa-4a62-8b64-f5e721633358)
-  
+
+##### Rerouting http requests to https
+![image](https://github.com/Hayden9993/group-d/assets/125922692/cb56a2de-0f19-4cc2-966e-3bdde5ad6c9f)
+
 #### New apache.pp manifest file
   
 ```
@@ -51,6 +55,11 @@ SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
   SetEnv HTTP_HOME /var/www/owncloud
 </Directory>
 </VirtualHost>
+
+<VirtualHost *:80>
+  ServerName app-d
+  Redirect / https://13.75.150.245
+</VirtualHost>
 ",
   }
 
@@ -76,5 +85,12 @@ SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
     refreshonly => true,
   }
 }
+```
+
+### enable config file with a2ensite
+  
+```
+sudo a2ensite owncloud.conf
+sudo systemctl reload apache2
 ```
   
