@@ -32,6 +32,6 @@ _There doesn't appear to be any issues with the disk space on the app vm so the 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/76eb7196-ab55-4ced-8aac-d102583b8df1)
   
-_This affirms our previous thoughts that it might not be a disk space issue_
+_This affirms our previous thoughts that it might not be a disk space issue as all nagios checks are failing on the app server_
   
   
