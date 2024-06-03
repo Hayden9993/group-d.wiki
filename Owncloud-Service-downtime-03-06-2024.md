@@ -86,9 +86,13 @@ _From viewing the ufw rules we discovered port 8140 was denied which appears to 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1f525003-82d9-4071-bf09-5c273ab3a0c2)
 
-####
-  
-
+#### Find a syntax error in this file ``` sudo vim /var/www/owncloud/config/config.php ```
+```  
+'dbhost' => 'db-d,
+  'dbtableprefix' => 'oc_',
+  'dbuser' => 'owncloud',
+  'dbpassword' => 'P@ssw0rdP@ssw0rd', /// changed the password to the actual password 
+```
  
 
   
