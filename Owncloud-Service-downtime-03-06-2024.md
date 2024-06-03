@@ -65,6 +65,16 @@ _Setting rules for OpenSSH, and port 5666 for nrpe so nagios can access commands
 ### New issue appeared on database _Too many connections_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/2eccaaba-1cf0-41e9-b56d-d196fab623b2)
+
+#### Find a syntax error in ``` sudo vim /var/www/owncloud/config/config.php ```
+
+```
+'dbhost' => 'db-d,
+  'dbtableprefix' => 'oc_',
+  'dbuser' => 'owncloud',
+  'dbpassword' => 'P@ssw0rdP@ssw0rd', /// changed the password to the actual password 
+```
+
   
 
   
