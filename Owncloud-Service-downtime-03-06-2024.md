@@ -51,6 +51,10 @@ _The issue must be between the management and the app machine, but a ping to the
 _After restart we were locked out as I forgot to enable ssh in the ufw rules. After contacting the manager the ufw was disabled_
 
 ### Re-enabling UFW with correct rules
+
+![image](https://github.com/Hayden9993/group-d/assets/125922692/500af024-497f-48bf-a965-da5f85acacc2)
+  
+_Enabling port 22 for ssh and port 5666 for nrpe so nagios can access commands on the app server_
   
 
   
