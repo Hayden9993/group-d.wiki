@@ -22,4 +22,8 @@ _Putting firewall back up_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/a71683ed-b1ac-4d10-bde1-a97ba6da55dc)
   
+### Inspecting app vm disk space yielded this message
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/5555b109-e845-4fb9-8536-1c0faacbeee3)
+  
   
