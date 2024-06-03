@@ -34,4 +34,12 @@ _There doesn't appear to be any issues with the disk space on the app vm so the 
   
 _This affirms our previous thoughts that it might not be a disk space issue as all nagios checks are failing on the app server_
   
+### Pinging the app server from the management server internally is successful
   
+![image](https://github.com/Hayden9993/group-d/assets/125922692/8066dace-8f04-4b4c-9e1a-66ae85a8612c)
+  
+_This means our other vms on the network can access the app machine just not any external connections_
+  
+_This is odd as our nagios page shows other machines as working fine which means that our nagios on the management is not broken_
+
+_The issue must be between the management and the app machine, but a ping to the app machine works fine which leads me to believe there is an issue in the configuration_
