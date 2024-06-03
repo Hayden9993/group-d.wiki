@@ -17,4 +17,6 @@ _apache service went down as displayed below. Screenshot was taken around 2:05pm
 _Putting firewall back up_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/f7627c51-4af7-44ca-a1af-c2d18dac44d3)
+
+### Due to the service still not being accessible I went to investigate the puppet module for owncloud
   
