@@ -48,3 +48,9 @@ _The issue must be between the management and the app machine, but a ping to the
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/e8ea6078-ad2c-4c07-81c6-1f77801a292b)
   
+_After restart we were locked out as I forgot to enable ssh in the ufw rules. After contacting the manager the ufw was disabled_
+
+### Re-enabling UFW with correct rules
+  
+
+  
