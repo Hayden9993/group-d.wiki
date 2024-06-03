@@ -65,18 +65,30 @@ _Setting rules for OpenSSH, and port 5666 for nrpe so nagios can access commands
 ### New issue appeared on database _Too many connections_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/2eccaaba-1cf0-41e9-b56d-d196fab623b2)
+  
+#### Restarting mariadb so we can get access
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/aac19f18-4b36-4266-ae0e-26562c86c50e)
+  
+_After restarting the mariadb the connections are still there so there must be a bot or person somewhere spamming our db with connections_
 
-#### Find a syntax error in ``` sudo vim /var/www/owncloud/config/config.php ```
+#### Changing db ufw to only allow connections from app server so outside connections cant reach our db
 
-```
-'dbhost' => 'db-d,
-  'dbtableprefix' => 'oc_',
-  'dbuser' => 'owncloud',
-  'dbpassword' => 'P@ssw0rdP@ssw0rd', /// changed the password to the actual password 
-```
+![image](https://github.com/Hayden9993/group-d/assets/125922692/03cb8e06-4ad5-4e9c-a9b6-2bb4c7e3e0d2)
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/46a9bc57-0e02-4f21-af23-e6460a942f11)
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/3c21e407-3c8d-4590-87db-853bedcb0b7b)
 
+_From viewing the ufw rules we discovered port 8140 was denied which appears to be the puppet port after a bit of research_
+
+#### forgot to add port 5666 to db server
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1f525003-82d9-4071-bf09-5c273ab3a0c2)
+
+####
   
 
-  
+ 
 
   
