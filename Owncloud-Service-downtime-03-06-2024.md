@@ -101,4 +101,7 @@ _From viewing the ufw rules we discovered port 8140 was denied which appears to 
 ```
  
 
-  
+
+#### Service is up 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/5e52074c-56e8-482e-bc64-87837f041eeb)
