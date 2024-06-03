@@ -113,3 +113,8 @@ _From viewing the ufw rules we discovered port 8140 was denied which appears to 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/3dcd4dab-ccfc-4020-9b83-e1d184c85c67)
 
 _After a restart It still appears to be not operational_
+
+#### Error still persist!
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/27e27653-d683-4c14-9e8e-cc5fe6d0a3a6)
+
