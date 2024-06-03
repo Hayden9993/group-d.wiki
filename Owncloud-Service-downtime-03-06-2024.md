@@ -52,9 +52,11 @@ _After restart we were locked out as I forgot to enable ssh in the ufw rules. Af
 
 ### Re-enabling UFW with correct rules
 
-![image](https://github.com/Hayden9993/group-d/assets/125922692/500af024-497f-48bf-a965-da5f85acacc2)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/7aace4a9-bf2d-41ee-b261-81cf411c4b46)
   
-_Setting rules for port 22 for ssh, and port 5666 for nrpe so nagios can access commands on the app server_
+![image](https://github.com/Hayden9993/group-d/assets/125922692/51c230b5-ba95-4ac0-b960-fafc39fdc1f6)
+  
+_Setting rules for OpenSSH, and port 5666 for nrpe so nagios can access commands on the app server_
  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/f7167844-86f5-40b6-8cc4-ae02b1c841fa)
 
