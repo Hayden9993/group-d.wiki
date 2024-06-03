@@ -43,3 +43,8 @@ _This means our other vms on the network can access the app machine just not any
 _This is odd as our nagios page shows other machines as working fine which means that our nagios on the management is not broken_
 
 _The issue must be between the management and the app machine, but a ping to the app machine works fine which leads me to believe there is an issue in the configuration_
+
+### Attempting reboot
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/e8ea6078-ad2c-4c07-81c6-1f77801a292b)
+  
