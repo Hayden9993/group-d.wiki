@@ -82,10 +82,16 @@ _After restarting the mariadb the connections are still there so there must be a
 
 _From viewing the ufw rules we discovered port 8140 was denied which appears to be the puppet port after a bit of research_
 
-#### forgot to add port 5666 to db server
+#### forgot to add port 5666 to db server and to allow traffic from management server for mariadb puppet check
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1f525003-82d9-4071-bf09-5c273ab3a0c2)
 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/58171379-2cac-41af-b481-c1200c270942)
+  
+#### Now all nagios checks are passing
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/63e14687-125d-450a-b31a-e5ec6af862e1)
+  
 #### Find a syntax error in this file ``` sudo vim /var/www/owncloud/config/config.php ```
 ```  
 'dbhost' => 'db-d,
