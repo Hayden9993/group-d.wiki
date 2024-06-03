@@ -11,3 +11,10 @@ _apache service went down as displayed below. Screenshot was taken around 2:05pm
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c439d4f1-595d-4bc4-b8cb-428f3d95862a)
   
 ### After inspecting firewall it appears that it is inactive
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1448a4dc-0fb4-4c92-a6d1-67fdf340b91f)
+  
+_Putting firewall back up_
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/f7627c51-4af7-44ca-a1af-c2d18dac44d3)
+  
