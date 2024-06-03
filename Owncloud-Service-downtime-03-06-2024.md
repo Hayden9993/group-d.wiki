@@ -18,5 +18,8 @@ _Putting firewall back up_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/f7627c51-4af7-44ca-a1af-c2d18dac44d3)
 
-### Due to the service still not being accessible I went to investigate the puppet module for owncloud
+### After firewall came up this nagios message appeared in slack
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/a71683ed-b1ac-4d10-bde1-a97ba6da55dc)
+  
   
