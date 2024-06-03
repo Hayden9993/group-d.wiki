@@ -58,7 +58,14 @@ _After restart we were locked out as I forgot to enable ssh in the ufw rules. Af
   
 _Setting rules for OpenSSH, and port 5666 for nrpe so nagios can access commands on the app server_
  
-![image](https://github.com/Hayden9993/group-d/assets/125922692/f7167844-86f5-40b6-8cc4-ae02b1c841fa)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/35274b7d-21f4-4fb1-98bf-92e6a5a03de7)
+  
+### After restart It looks okay
+  
+### New issue appeared on database _Too many connections_
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/2eccaaba-1cf0-41e9-b56d-d196fab623b2)
+  
 
   
 
