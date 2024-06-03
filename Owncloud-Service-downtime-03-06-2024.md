@@ -27,5 +27,11 @@ _Putting firewall back up_
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/5555b109-e845-4fb9-8536-1c0faacbeee3)
   
 _There doesn't appear to be any issues with the disk space on the app vm so the issue must be somewhere else_
+
+### Screenshot of our nagios page on the app-d machine 
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/76eb7196-ab55-4ced-8aac-d102583b8df1)
+  
+_This affirms our previous thoughts that it might not be a disk space issue_
   
   
