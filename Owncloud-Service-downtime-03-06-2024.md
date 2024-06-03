@@ -91,17 +91,6 @@ _From viewing the ufw rules we discovered port 8140 was denied which appears to 
 #### Now all nagios checks are passing
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/63e14687-125d-450a-b31a-e5ec6af862e1)
-  
-#### Find a syntax error in this file ``` sudo vim /var/www/owncloud/config/config.php ```
-```  
-'dbhost' => 'db-d,
-  'dbtableprefix' => 'oc_',
-  'dbuser' => 'owncloud',
-  'dbpassword' => 'P@ssw0rdP@ssw0rd', /// changed the password to the actual password 
-```
- 
 
 
-#### Service is up 
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/5e52074c-56e8-482e-bc64-87837f041eeb)
