@@ -106,5 +106,10 @@ _From viewing the ufw rules we discovered port 8140 was denied which appears to 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/63e14687-125d-450a-b31a-e5ec6af862e1)
 
+#### Allowing all local network connections on app server as it may be having issues recieving packets from the database
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/d6ec7249-af62-4d91-b99a-8fe73e70129c)
 
+![image](https://github.com/Hayden9993/group-d/assets/125922692/3dcd4dab-ccfc-4020-9b83-e1d184c85c67)
 
+_After a restart It still appears to be not operational_
