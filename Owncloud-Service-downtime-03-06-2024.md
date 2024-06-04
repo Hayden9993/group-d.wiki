@@ -125,3 +125,9 @@ _After a restart It still appears to be not operational_
 #### Syntax error 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/ee8b6a6d-aeec-46a8-b795-710aef32a24e)
+
+### We have figured out that our database has lost all data
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/55881dcd-7cd6-4142-90b7-e863c1f32a34)
+  
+_Through this we have discovered a flaw in our backup system as it only maintains one backup and not a history of many backups as it is a dump therefore we have lost all of our data and will need to reset our database_
