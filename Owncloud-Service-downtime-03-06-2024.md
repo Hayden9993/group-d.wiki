@@ -147,5 +147,5 @@ flush privileges;
 _Outside of mariadb on db server_
   
 ```
-
+sudo sed -i "/\[mysqld\]/atransaction-isolation = READ-COMMITTED\nperformance_schema = on" /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
