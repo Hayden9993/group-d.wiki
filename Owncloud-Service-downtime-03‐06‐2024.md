@@ -154,6 +154,8 @@ sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 ### Attempting to setup the database for owncloud
   
 ```
+sudo su -l www-data -s /bin/bash
+cd owncloud
 ./occ maintenance:install \
     --database "mysql" \
     --database-name "owncloud" \
