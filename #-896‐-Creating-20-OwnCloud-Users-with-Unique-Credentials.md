@@ -21,7 +21,7 @@ do
   fi
   username="ocuser$num"
   export password=$(openssl rand -base64 12)
-  cat "$username : $password" >> users.txt
+  echo "$username : $password" >> users.txt
   sudo -u www-data OC_PASS=$password php occ user:add \
         --password-from-env \
         $username
