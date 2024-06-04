@@ -150,8 +150,9 @@ _Outside of mariadb on db server_
 sudo sed -i "/\[mysqld\]/atransaction-isolation = READ-COMMITTED\nperformance_schema = on" /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 ```
-
-
+  
+### Attempting to setup the database for owncloud
+  
 ```
 ./occ maintenance:install \
     --database "mysql" \
@@ -162,3 +163,9 @@ sudo /opt/puppetlabs/puppet/bin/puppet agent --test
     --admin-user "admin" \
     --admin-pass "P@ssw0rdP@ssw0rd"
 ```
+  
+This returns this error
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/4c6a3fb2-502d-4a3c-9977-ccef614ad77e)
+  
+
