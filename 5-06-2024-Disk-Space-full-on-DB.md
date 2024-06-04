@@ -1,4 +1,17 @@
 ### Noticed at 11:36 that the disk space was Critical via nagios 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/a8d46d2b-901d-4862-aa84-690d483a3c2a)
+
+### looking for files that are taking up all the disk space
   
+Started at root and looked for which directory had the largest size ```du -cha --max-depth=1 / | grep -E "M|G"```
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c84f7692-674e-4a51-97ae-eaa3a659be97)
+  
+_From the output of this command we can see that /root has 27G which is a lot of space for it to be using_
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c8551b20-512b-4566-bfe2-e0227659a1f8)
+  
+There seems to be a bunch of filldisk files in root that aren't needed and are taking up space
+  
+### Removing filldisk files
