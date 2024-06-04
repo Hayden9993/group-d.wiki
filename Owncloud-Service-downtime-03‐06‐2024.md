@@ -150,3 +150,15 @@ _Outside of mariadb on db server_
 sudo sed -i "/\[mysqld\]/atransaction-isolation = READ-COMMITTED\nperformance_schema = on" /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 ```
+
+
+```
+./occ maintenance:install \
+    --database "mysql" \
+    --database-name "owncloud" \
+    --database-user "owncloud" \
+    --database-pass "P@ssw0rdP@ssw0rd" \
+    --data-dir "/var/www/owncloud/data" \
+    --admin-user "admin" \
+    --admin-pass "P@ssw0rdP@ssw0rd"
+```
