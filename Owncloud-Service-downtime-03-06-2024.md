@@ -118,3 +118,9 @@ _After a restart It still appears to be not operational_
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/27e27653-d683-4c14-9e8e-cc5fe6d0a3a6)
 
+#### Found a missing speechmark in config.php file
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/eb4e0f86-a97f-4266-921a-b92b019349d8)
+  
+####
+
