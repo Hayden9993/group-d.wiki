@@ -122,5 +122,6 @@ _After a restart It still appears to be not operational_
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/eb4e0f86-a97f-4266-921a-b92b019349d8)
   
-####
+#### Syntax error 
 
+![image](https://github.com/Hayden9993/group-d/assets/64877434/ee8b6a6d-aeec-46a8-b795-710aef32a24e)
