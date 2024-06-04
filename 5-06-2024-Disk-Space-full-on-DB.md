@@ -23,6 +23,10 @@ After removing files some reappear after a while
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/a9ba5c42-f406-4f9c-b539-0f7d7546f93b)
   
 This means there is likely a script running that is making them
+    
+![image](https://github.com/Hayden9993/group-d/assets/125922692/e2a7d281-db01-401e-9315-ba8dee81b2d4)
   
+
+
 
   
