@@ -17,4 +17,12 @@ There seems to be a bunch of filldisk files in root that aren't needed and are t
 ### Removing filldisk files
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/65575714-237c-4dc1-9dd0-36241bf13da1)
+
+After removing files some reappear after a while
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/a9ba5c42-f406-4f9c-b539-0f7d7546f93b)
+  
+This means there is likely a script running that is making them
+  
+
   
