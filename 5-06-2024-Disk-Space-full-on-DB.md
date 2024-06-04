@@ -15,3 +15,6 @@ _From the output of this command we can see that /root has 27G which is a lot of
 There seems to be a bunch of filldisk files in root that aren't needed and are taking up space
   
 ### Removing filldisk files
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/65575714-237c-4dc1-9dd0-36241bf13da1)
+  
