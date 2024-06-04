@@ -168,4 +168,6 @@ This returns this error
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/4c6a3fb2-502d-4a3c-9977-ccef614ad77e)
   
+_Clearly the issue is that the tables don't exist inside the database, however, these commands should create these tables inside of the database_
+  
 
