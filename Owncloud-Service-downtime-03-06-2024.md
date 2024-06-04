@@ -131,3 +131,21 @@ _After a restart It still appears to be not operational_
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/55881dcd-7cd6-4142-90b7-e863c1f32a34)
   
 _Through this we have discovered a flaw in our backup system as it only maintains one backup and not a history of many backups as it is a dump therefore we have lost all of our data and will need to reset our database_
+
+### Resetting database
+  
+_inside of mariadb_
+  
+```
+drop database owncloud;
+create database owncloud;
+CREATE USER 'owncloud'@'10.2.0.6' identified by 'P@ssw0rdP@ssw0rd';
+grant all privileges on *.* to 'owncloud'@'10.2.0.6' with grant option;
+flush privileges;
+```
+  
+_Outside of mariadb on db server_
+  
+```
+
+```
