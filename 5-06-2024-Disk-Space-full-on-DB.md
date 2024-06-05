@@ -33,9 +33,14 @@ This dd process looks to be the culprit upon further research as it seems to be 
 The process id of dd appears to be changing every 20 seconds or so as the process seems to appear and reappear which could be another script calling it
 we may have to find the parent process
   
-![image](https://github.com/Hayden9993/group-d/assets/125922692/57b59a84-dfaf-4112-9414-b87721a1227f)
+![image](https://github.com/Hayden9993/group-d/assets/125922692/c4de877c-f9a4-4eb6-8d34-b1ba1deeb85c)
   
-When inspecting one of the dd processes looking for the parent id we get these which suggests there are multiple parents
+the parent id of the dd proccess seems to be 19810
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/d60c4656-0028-471b-8800-29d59d6f486b)
+  
+after inspecting the command name of the parent process it appears to be the su command which is not very helpful but we can try to kill that process
+
 
 
   
