@@ -23,10 +23,19 @@ After removing files some reappear after a while
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/a9ba5c42-f406-4f9c-b539-0f7d7546f93b)
   
 This means there is likely a script running that is making them
-    
+  
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/e2a7d281-db01-401e-9315-ba8dee81b2d4)
   
-
+This dd process looks to be the culprit upon further research as it seems to be a file copying process
+  
+### Killing dd process
+  
+The process id of dd appears to be changing every 20 seconds or so as the process seems to appear and reappear which could be another script calling it
+we may have to find the parent process
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/57b59a84-dfaf-4112-9414-b87721a1227f)
+  
+When inspecting one of the dd processes looking for the parent id we get these which suggests there are multiple parents
 
 
   
