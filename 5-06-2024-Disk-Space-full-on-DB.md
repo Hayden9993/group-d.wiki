@@ -40,7 +40,9 @@ the parent id of the dd proccess seems to be 19810
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/d60c4656-0028-471b-8800-29d59d6f486b)
   
 after inspecting the command name of the parent process it appears to be the su command which is not very helpful but we can try to kill that process
-
-
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/1e3438b6-5fcf-4dbe-aa94-31d559897ff0)
+  
+This did not change anything. Another interesting thing about the dd and su processes is that they share the terminal
 
   
