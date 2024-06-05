@@ -29,9 +29,7 @@ fi
 
 ### NRPE Configuration 
 
-#### Edited the NRPE configuration file 
-
-```/etc/nagios/nrpe.cfg ```
+* Edited the NRPE configuration file ```/etc/nagios/nrpe.cfg ```
 
 ##### Added this check command with all the other check comands inside DB in the nrpe.cfg file 
 ``` 
