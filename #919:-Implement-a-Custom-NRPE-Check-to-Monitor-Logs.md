@@ -26,17 +26,16 @@ fi
 
 * Made the script executable ```chmod +x /usr/lib/nagios/plugins/check_logfile.sh ```
 
-
+## Mgmt Server
 ### NRPE Configuration 
 
-* Edited the NRPE configuration file ```/etc/nagios/nrpe.cfg ```
+* Edited the NRPE configuration file ```/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg ```
 
 ##### Added this check command with all the other check comands inside DB in the nrpe.cfg file 
 ``` 
 command[check_logfile]=/usr/lib/nagios/plugins/check_logfile.sh
 ```
 
-## Mgmt Server
 ### Nagios Configuration 
 
 #### Inside existing config.pp file
