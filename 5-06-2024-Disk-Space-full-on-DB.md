@@ -43,6 +43,12 @@ after inspecting the command name of the parent process it appears to be the su 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/1e3438b6-5fcf-4dbe-aa94-31d559897ff0)
   
-This did not change anything. Another interesting thing about the dd and su processes is that they share the terminal
+This did not change anything. Another interesting thing about the dd and su processes is that they share the terminal pts/0 so killing all processes using that terminal could work
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/08d65b16-26df-4931-9938-9b06eae800a2)
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/17af49e7-0b14-40b9-9d0a-59f9ef3a8aea)
+  
+That seems to have worked and no more filldisks are being made
 
   
