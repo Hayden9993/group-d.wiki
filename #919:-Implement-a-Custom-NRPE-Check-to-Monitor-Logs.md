@@ -24,7 +24,8 @@ else
 fi
 ```
 
-#### Made the script executable ```chmod +x /usr/lib/nagios/plugins/check_logfile.sh ```
+* Made the script executable ```chmod +x /usr/lib/nagios/plugins/check_logfile.sh ```
+
 
 ### NRPE Configuration 
 
