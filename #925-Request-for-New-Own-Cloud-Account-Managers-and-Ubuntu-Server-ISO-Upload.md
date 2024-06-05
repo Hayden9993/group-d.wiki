@@ -1,4 +1,4 @@
-### Downloading ubuntu server onto app server _to ```/home/group-d```_
+### Downloading ubuntu server onto app server _at ```/home/group-d```_
 ```
 wget https://releases.ubuntu.com/24.04/ubuntu-24.04-live-server-amd64.iso
 ```
