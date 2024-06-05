@@ -31,6 +31,8 @@ fi
 
 * Edited the NRPE configuration file ```/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg ```
 
+``` sudo systemctl restart nagios-nrpe-server ```
+
 ##### Added this check command with all the other check comands inside DB in the nrpe.cfg file 
 ``` 
 command[check_logfile]=/usr/lib/nagios/plugins/check_logfile.sh
