@@ -173,3 +173,12 @@ This returns this error
 _Clearly the issue is that the tables don't exist inside the database, however, these commands should create these tables inside of the database_
   
 
+
+_This issue has been resolved by the manager and now we are able login to Owncloud and service is back up_
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/68beb622-e047-41d4-8ff9-0e62187bb4b1)
+
+
+
+
+
