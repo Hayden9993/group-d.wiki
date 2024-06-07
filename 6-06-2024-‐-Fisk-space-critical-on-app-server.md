@@ -1,4 +1,4 @@
-#### After a quick look I found a filldisk file on the /var/tmp directory
+#### After a quick look found a filldisk file on the /var/tmp directory
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c9afe4a6-a5ca-4ae1-9f66-87088eb01e15)
 
