@@ -66,12 +66,11 @@ command[check_ssh_logins]=/usr/lib/nagios/plugins/check_ssh_logins.sh
 ## Mgmt Server
 * Edited the NRPE configuration file ```/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg ```
 
-```
-
 ``` sudo systemctl restart nagios-nrpe-server ```
 
 
 ### Make Nagios check inside puppet module
+
 #### Inside existing config.pp file
 ```
 nagios_hostgroup {"Check-SSH-Logins":
@@ -82,8 +81,8 @@ nagios_hostgroup {"Check-SSH-Logins":
 }
 ```
 
-```
-nagios_service { "ssh_failed_logins":
+
+```nagios_service { "ssh_failed_logins":
   service_description => "SSH Failed Logins",
   hostgroup_name => "Check-SSH-Logins",
   target => "/etc/nagios3/conf.d/ppt_services.cfg",
