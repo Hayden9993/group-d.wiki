@@ -56,3 +56,53 @@ fi
 * Made the script executable chmod +x /usr/lib/nagios/plugins/check_ssh_logins.sh
 
 
+### Apply to all the nrpe.cfg files
+
+##### Added this check command with all the other check commands inside db, mgmt, backup, app in the nrpe.cfg file 
+``` 
+command[check_ssh_logins]=/usr/lib/nagios/plugins/check_ssh_logins.sh
+```
+
+## Mgmt Server
+* Edited the NRPE configuration file ```/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg ```
+
+```
+
+``` sudo systemctl restart nagios-nrpe-server ```
+
+
+### Make Nagios check inside puppet module
+#### Inside existing config.pp file
+```
+nagios_hostgroup {"Check-SSH-Logins":
+  target => "/etc/nagios3/conf.d/ppt_hostgroups.cfg",
+  mode => "0444",
+  alias => "Check failed ssh logins",
+  members => "db-d, mgmt-d, app-d, backup-d",
+}
+```
+
+```
+nagios_service { "ssh_failed_logins":
+  service_description => "SSH Failed Logins",
+  hostgroup_name => "Check-SSH-Logins",
+  target => "/etc/nagios3/conf.d/ppt_services.cfg",
+  check_command => "check_nrpe!check_ssh_logins",
+  max_check_attempts => 3,
+  retry_check_interval => 1,
+  normal_check_interval => 5,
+  check_period => "24x7",
+  notification_interval => 30,
+  notification_period => "24x7",
+  notification_options => "w,u,c,r",
+  contact_groups => "slackgroup",
+  mode => "0444",
+}
+```
+
+* Test puppet agent ```  sudo /opt/puppetlabs/puppet/bin/puppet agent --test ```
+* Restart nagios3
+
+
+
+
