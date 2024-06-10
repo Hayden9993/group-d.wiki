@@ -102,6 +102,9 @@ nagios_hostgroup {"Check-SSH-Logins":
 * Test puppet agent ```  sudo /opt/puppetlabs/puppet/bin/puppet agent --test ```
 * Restart nagios3
 
+#### Current error while testing
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/4c75d793-4c15-459c-bb45-b136d6c56d98)
 
 
 
