@@ -55,6 +55,11 @@ fi
 
 * Made the script executable chmod +x /usr/lib/nagios/plugins/check_ssh_logins.sh
 
+* Manually execute the script to ensure it runs without errors.
+``` sudo /usr/lib/nagios/plugins/check_ssh_logins.sh ```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/2b23c939-ce65-4d5c-b803-312f95e12827)
+
 
 ### Apply to all the nrpe.cfg files
 
