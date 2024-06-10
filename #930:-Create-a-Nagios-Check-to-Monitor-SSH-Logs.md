@@ -53,3 +53,6 @@ else
 fi
 ```
 
+* Made the script executable chmod +x /usr/lib/nagios/plugins/check_ssh_logins.sh
+
+
