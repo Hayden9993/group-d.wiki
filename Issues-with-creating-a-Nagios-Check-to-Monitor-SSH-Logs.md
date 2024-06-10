@@ -12,5 +12,7 @@
 
 ### Possible Solutions!
 
-#### Regenerate and Clean certifictes
+#### Regenerate and Clean certificates
+
+#### helpful link: https://github.com/Hayden9993/group-d/wiki/Puppet-setup
 
