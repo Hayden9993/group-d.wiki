@@ -127,3 +127,56 @@ class ssh_disable_root_login (
 
 ### Step 4: Disable Password Authentication and Enable Public Key Authentication
 
+#### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and make new init.pp file in that directory
+```
+sudo mkdir ssh_disable_password_auth
+cd ssh_disable_password_auth
+sudo mkdir files
+sudo mkdir manifests
+
+cd manifests 
+sudo touch init.pp
+```
+#### inside init.pp
+```
+class ssh_disable_password_auth (
+  Boolean $disable_password_auth = true,
+) {
+  package { 'nano':
+    ensure => installed,
+  }
+
+  service { 'ssh':
+    ensure => running,
+    enable => true,
+    require => Package['openssh-server'],
+  }
+
+  $password_auth = if $disable_password_auth {
+    'no'
+  } else {
+    'yes'
+  }
+
+  augeas { 'disable_root_login':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      "set PasswordAuthentication ${password_auth}",
+    ],
+    onlyif  => "match PasswordAuthentication[. = '${password_auth}'] size == 0",
+    require => Package['openssh-server'],
+    notify  => Service['ssh'],
+  }
+
+  # enable PubkeyAuthentication
+   augeas { 'enable_pubkey_auth':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      'set PubkeyAuthentication yes',
+    ],
+    onlyif  => "match PubkeyAuthentication[. = 'yes'] size == 0",
+    require => Package['openssh-server'],
+    notify  => Service['ssh'],
+  }
+}
+```
