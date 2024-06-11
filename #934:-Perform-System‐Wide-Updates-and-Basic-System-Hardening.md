@@ -1,3 +1,123 @@
+### Step 1: keep SSH Updated
+
+#### make new puppet module directory in mgmt server and make new init.pp file in that directory
+```
+sudo mkdir update_ssh
+cd update_ssh
+sudo mkdir files
+sudo mkdir manifests
+
+cd manifests 
+sudo touch init.pp
+```
+#### inside init.pp
+```
+class update_ssh {
+
+  # Ensure grep is installed
+  package { 'grep':
+    ensure => installed,
+  }
+
+  # Ensure the apt package list is up to date
+  exec { 'apt_update':
+    command   => '/usr/bin/apt-get update',
+    path      => ['/usr/local/sbin', '/usr/sbin', '/sbin', '/usr/local/bin', '/usr/bin', '/bin'],
+    unless    => 'test $(find /var/lib/apt/periodic/update-success-stamp -mtime -1 -print)',
+    logoutput => true,
+    require   => Package['grep'],
+  }
+
+  # Ensure the openssh-server package is updated
+  package { 'openssh-server':
+    ensure  => latest,
+    require => Exec['apt_update'],
+  }
+
+  # Upgrade all other packages on the system
+  exec { 'apt_upgrade':
+    command     => '/usr/bin/apt-get upgrade ssh -y',
+    path        => ['/usr/local/sbin', '/usr/sbin', '/sbin', '/usr/local/bin', '/usr/bin', '/bin'],
+    unless      => '/usr/bin/apt-get upgrade --just-print | /bin/grep "0 upgraded"',
+    logoutput   => true,
+    require     => Exec['apt_update'],
+  }
+
+  # Log a message indicating the update is complete
+  notify { 'SSH update and system upgrade complete':
+    require => Exec['apt_upgrade'],
+  }
+}
+```
+
+* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/13192f68-cde8-4326-93c9-071aa653c543)
+
+### Then perform a test for all 4 servers (should give no errors) (these tests are taken after making the disbale_root_login changes)
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/def604b1-942b-4c09-a29a-03c584e8fd35)
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/1b979003-72e5-4cef-b66f-f7b963899cc9)
+
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/f7a83364-d34e-41dd-b1a4-c08d7c771f77)
 
+![image](https://github.com/Hayden9993/group-d/assets/64877434/90689304-7101-45de-a132-b0e108423fc3)
+
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/368c0ea4-7ea0-4277-877b-482ff8564aaa)
+
+### Step 2: Disable root Login
+
+**** Improtant! Make a backup: sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak****
+
+#### make new puppet module directory in mgmt server and make new init.pp file in that directory
+```
+sudo mkdir ssh_disable_root_login
+cd ssh_disable_root_login
+sudo mkdir files
+sudo mkdir manifests
+
+cd manifests 
+```
+#### inside init.pp
+```
+class ssh_disable_root_login (
+  Boolean $disable_root_login = true,
+) {
+  package { 'nano':
+    ensure => installed,
+  }
+
+  service { 'ssh':
+    ensure => running,
+    enable => true,
+    require => Package['openssh-server'],
+  }
+
+  $permit_root_login = if $disable_root_login {
+    'no'
+  } else {
+    'yes'
+  }
+
+  augeas { 'disable_root_login':
+    context => '/files/etc/ssh/sshd_config',
+    changes => [
+      "set PermitRootLogin ${permit_root_login}",
+    ],
+    onlyif  => "match PermitRootLogin[. = '${permit_root_login}'] size == 0",
+    require => Package['openssh-server'],
+    notify  => Service['ssh'],
+  }
+}
+```
+
+* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/7dc8a98d-bac0-4ac9-9354-4129964605fe)
+
+
+* The screenshots for the testes are above 
