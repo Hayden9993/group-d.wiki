@@ -43,6 +43,11 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/58c98a3e-f795-439c-9101-a52b19c26453)
 
+#### Signed it on mgmt-d 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/a19570c6-1168-4643-b52b-61d5f31e0396)
+
+
 #### Similarly for backup and app 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/dea61faf-464b-452a-bd70-cc8ba7429a77)
