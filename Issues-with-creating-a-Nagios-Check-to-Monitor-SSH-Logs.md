@@ -28,5 +28,34 @@
 #### The puppetserver running again 
 ![image (4)](https://github.com/Hayden9993/group-d/assets/64877434/6803b723-b0ef-451a-a721-7d0e97de47ec)
 
+#### Run a test again  
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/d4718583-29e3-45e8-9c3f-fda7c4dcb2a3)
+
+#### ```UNKOWN``` error at this stage
+
+![image (5)](https://github.com/Hayden9993/group-d/assets/64877434/c4a99f4f-f34e-431f-b059-82016d851bad)
+
+_ Signed the certificate from db-d 
+
+#### Run a test on db again which brings up the check on nagios
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/58c98a3e-f795-439c-9101-a52b19c26453)
+
+#### Similarly for backup and app 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/dea61faf-464b-452a-bd70-cc8ba7429a77)
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/3c235682-a354-416a-b05a-fcd80be328d7)
+
+#### Signed the requested certificates on mgmt-d
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/6996777e-015e-412f-8b47-ad55eaeee4e9)
+
+* Restart nagios3 ``` sudo systemctl restart nagios3```
+
+### Can now see the Checks on Nagios
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/64a408c5-ec45-48e1-9b31-b7bac714cad3)
 
 
