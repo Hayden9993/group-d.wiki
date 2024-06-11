@@ -41,12 +41,14 @@
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/81ef1c9c-8366-4fab-b14a-d63e2da68ff7)
 
-![image](https://github.com/Hayden9993/group-d/assets/64877434/58c98a3e-f795-439c-9101-a52b19c26453)
 
 #### Signed it on mgmt-d 
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/a19570c6-1168-4643-b52b-61d5f31e0396)
 
+##### Run a test again which brings the service up and run checks 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/58c98a3e-f795-439c-9101-a52b19c26453)
 
 #### Similarly for backup and app 
 
