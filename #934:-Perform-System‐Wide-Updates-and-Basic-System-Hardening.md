@@ -1,6 +1,6 @@
 ### Step 1: keep SSH Updated
 
-#### make new puppet module directory in mgmt server and make new init.pp file in that directory
+#### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and make new init.pp file in that directory
 ```
 sudo mkdir update_ssh
 cd update_ssh
@@ -73,9 +73,9 @@ sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 
 **** Improtant! Make a backup: sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak****
 
-#### make new puppet module directory in mgmt server and make new init.pp file in that directory
+#### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and make new init.pp file in that directory
 ```
-sudo mkdir ssh_disable_root_login
+sudo mkdir ssh_disable_root_login 
 cd ssh_disable_root_login
 sudo mkdir files
 sudo mkdir manifests
