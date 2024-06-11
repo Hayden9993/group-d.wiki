@@ -36,9 +36,10 @@
 
 ![image (5)](https://github.com/Hayden9993/group-d/assets/64877434/c4a99f4f-f34e-431f-b059-82016d851bad)
 
-_ Signed the certificate from db-d 
 
-#### Run a test on db again which brings up the check on nagios
+#### Run a test on db again which generates a certificate 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/81ef1c9c-8366-4fab-b14a-d63e2da68ff7)
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/58c98a3e-f795-439c-9101-a52b19c26453)
 
