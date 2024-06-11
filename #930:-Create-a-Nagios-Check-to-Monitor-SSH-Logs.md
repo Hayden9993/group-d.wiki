@@ -113,9 +113,10 @@ nagios_hostgroup {"Check-SSH-Logins":
 
 ### Troubleshooting!
 
-``` All the issues and troubleshooting on this page: 
+``` All the issues and troubleshooting on this page: ```https://github.com/Hayden9993/group-d/wiki/Issues-with-creating-a-Nagios-Check-to-Monitor-SSH-Logs```
 
 
+### All the checks are running!
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/9a607a6b-0403-4b56-8c89-41eaca7853c4)
 
