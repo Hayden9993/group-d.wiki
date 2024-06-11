@@ -121,3 +121,8 @@ class ssh_disable_root_login (
 
 
 * The screenshots for the testes are above 
+
+### Step 3: Enable fail2ban
+
+### Step 4: Disable Password Authentication and Enable Public Key Authentication
+
