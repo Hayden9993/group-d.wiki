@@ -14,5 +14,19 @@
 
 #### Regenerate and Clean certificates
 
-#### helpful link: https://github.com/Hayden9993/group-d/wiki/Puppet-setup
+#### helpful link: ``` https://github.com/Hayden9993/group-d/wiki/Puppet-setup```
+
+## SOLUTION!
+#### No permissions on puppet 
+
+![image (2)](https://github.com/Hayden9993/group-d/assets/64877434/d058ebeb-5882-4017-bb37-0781fec4664b)
+
+#### Set permissions again
+
+![image (3)](https://github.com/Hayden9993/group-d/assets/64877434/5e75314b-a241-40fd-b156-580fd763b454)
+
+#### The puppetserver running again 
+![image (4)](https://github.com/Hayden9993/group-d/assets/64877434/6803b723-b0ef-451a-a721-7d0e97de47ec)
+
+
 
