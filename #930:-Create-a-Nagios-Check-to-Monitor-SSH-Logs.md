@@ -111,5 +111,12 @@ nagios_hostgroup {"Check-SSH-Logins":
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/4c75d793-4c15-459c-bb45-b136d6c56d98)
 
+### Troubleshooting!
+
+``` All the issues and troubleshooting on this page: 
+
+
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/9a607a6b-0403-4b56-8c89-41eaca7853c4)
 
 
