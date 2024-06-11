@@ -81,6 +81,7 @@ sudo mkdir files
 sudo mkdir manifests
 
 cd manifests 
+sudo touch init.pp
 ```
 #### inside init.pp
 ```
