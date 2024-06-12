@@ -204,3 +204,8 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDnRbke0uTcb30UjCXOxwaP8J6HXXjqlmk6/8Xdetwb
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/912461cb-50c3-4ce5-97a8-8c7d36689471)
   
 ### Changing permissions to ssh keys on all systems
+
+```
+sudo chmod 600 ~/.ssh/id_rsa
+sudo chmod 644 ~/.ssh/id_rsa.pub
+```
