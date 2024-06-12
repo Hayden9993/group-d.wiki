@@ -112,7 +112,7 @@ class ssh_disable_root_login (
 }
 ```
 
-* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
+* Apply include ssh_disable_root_login module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/7dc8a98d-bac0-4ac9-9354-4129964605fe)
 
@@ -246,7 +246,7 @@ class ssh_disable_password_auth (
 }
 ```
 
-* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ``` and perform a test again 
+* Apply ssh_disable_password_auth module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ``` and perform a test again 
 ```
 sudo /opt/puppetlabs/puppet/bin/puppet agent --test
 
@@ -288,8 +288,8 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 
 #### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and files as shown in the screenshot below 
 ```
-sudo mkdir fail2ban
-cd fail2ban
+sudo mkdir ssh_allowusers
+cd ssh_allowusers
 sudo mkdir files
 sudo mkdir manifests
 sudo mkdir templates
