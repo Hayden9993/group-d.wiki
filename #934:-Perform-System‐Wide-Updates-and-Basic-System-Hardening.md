@@ -212,13 +212,19 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 
 ### Applying UFW rules to limit ssh access
 
-#### app and db servers
+#### db server
 
 ```
 sudo ufw allow from 10.2.0.4
 ```
 
 #### backup server
+```
+sudo ufw allow from 10.2.0.4
+sudo ufw allow from 10.2.0.7
+```
+
+#### app server
 ```
 sudo ufw allow from 10.2.0.4
 sudo ufw allow from 10.2.0.7
