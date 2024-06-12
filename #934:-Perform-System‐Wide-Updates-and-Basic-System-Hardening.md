@@ -197,4 +197,9 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDIlZYbrO/oeH74tP/bDgcn3cWgPWuXMCN7rQJgJR6W
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDnRbke0uTcb30UjCXOxwaP8J6HXXjqlmk6/8XdetwbvDFa4s3b93m7AZAxSk8dveWF58SIOQDH8JkBhyA2e6Z6pb1JrUyDrlo5vH7erdr7Z/x7mwbx+xcHHNkEfuYpHLswBfX/G0t0kNYoaWi3XB10Ukk0RO3BcVamOokakHetObgK/KbX5V6JM3OxNVCLCEiydm9mq/hI/sXyCcCuDME5+C9IDpFcda8YmVHi5f4HOW3V5rozMhAuuQEQXyOcaMZK9dX9NxBxefIknW4Ts5DspH9oylVF6raWU8Zcj3UTC9jKEFfGLGL0Auz0ystmL/w7fst668aXURupsSq1bu05NBQVVrzVpbWlSQSjfmPisAAFC08jV7qRV3pC4vsbclrRSCVYOh6sr6aXVSN56LuLgvtpCR3Ww24v0/wgjbGhiPd2mnu7PPMFAxvYRZb70MedPP5972OWHT2zUzoNIJohpLTOWpdR3y+XocD3h3//oMCPlizB/PdXTNB806pOca0= kaurr22@fthictedge01
 ```
 
-### Modifying allowed hosts
+### Modifying authorized keys
+
+#### adding smitht7 and kaur22 gateway pub keys to management server
+  
+![image](https://github.com/Hayden9993/group-d/assets/125922692/912461cb-50c3-4ce5-97a8-8c7d36689471)
+  
