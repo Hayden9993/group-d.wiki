@@ -61,12 +61,14 @@ fi
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/2b23c939-ce65-4d5c-b803-312f95e12827)
 
 
-### Apply to all the nrpe.cfg files
-
-##### Added this check command with all the other check commands inside db, mgmt, backup, app in the nrpe.cfg file 
+#### Added this check command with all the other check commands inside db, mgmt, backup, app in the nrpe.cfg file 
 ``` 
 command[check_ssh_logins]=/usr/lib/nagios/plugins/check_ssh_logins.sh
 ```
+
+* This example is from mgmt server 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/92982489-789a-423f-b9e4-70b9694fa88c)
 
 ## Mgmt Server
 * Edited the NRPE configuration file ```/etc/puppetlabs/code/modules/nrpe/files/nrpe.cfg ```
