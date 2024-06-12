@@ -246,7 +246,11 @@ class ssh_disable_password_auth (
 }
 ```
 
-* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
+* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ``` and perform a test again 
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+
+```
 
 ### Generating keys
 
@@ -281,6 +285,106 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 
 
 ### Step 6: Applying UFW rules to limit ssh access
+
+#### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and files as shown in the screenshot below 
+```
+sudo mkdir fail2ban
+cd fail2ban
+sudo mkdir files
+sudo mkdir manifests
+sudo mkdir templates
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/5d73592e-d91f-486e-abf3-29c754316096)
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/47bc6f32-646a-4369-aa9a-fb9abdd3bed6)
+
+#### inside init.pp 
+```
+class ssh_allowusers {
+  file { '/etc/ssh/sshd_config':
+    ensure  => file,
+    content => template('ssh_allowusers/sshd_config.erb'),
+    notify  => Service['ssh'],
+  }
+}
+```
+
+#### inside template/ inside sshd_config.erb (copy the content from this file ``` sudo cat /etc/ssh/sshd_config``` to the template file)```
+```
+#GSSAPIAuthentication no
+#GSSAPICleanupCredentials yes
+#GSSAPIStrictAcceptorCheck yes
+#GSSAPIKeyExchange no
+ 
+# Set this to 'yes' to enable PAM authentication, account processing,
+# and session processing. If this is enabled, PAM authentication will
+# be allowed through the ChallengeResponseAuthentication and
+# PasswordAuthentication.  Depending on your PAM configuration,
+# PAM authentication via ChallengeResponseAuthentication may bypass
+# the setting of "PermitRootLogin without-password".
+# If you just want the PAM account and session checks to run without
+# PAM authentication, then enable this but set PasswordAuthentication
+# and ChallengeResponseAuthentication to 'no'.
+UsePAM yes
+ 
+#AllowAgentForwarding yes
+#AllowTcpForwarding yes
+#GatewayPorts no
+X11Forwarding yes
+#X11DisplayOffset 10
+#X11UseLocalhost yes
+#PermitTTY yes
+PrintMotd no
+#PrintLastLog yes
+#TCPKeepAlive yes
+#UseLogin no
+#PermitUserEnvironment no
+#Compression delayed
+#ClientAliveInterval 0
+#ClientAliveCountMax 3
+#UseDNS no
+#PidFile /var/run/sshd.pid
+#MaxStartups 10:30:100
+#PermitTunnel no
+#ChrootDirectory none
+#VersionAddendum none
+ 
+# no default banner path
+#Banner none
+ 
+# Allow client to pass locale environment variables
+AcceptEnv LANG LC_*
+ 
+# override default of no subsystems
+Subsystem sftp  /usr/lib/openssh/sftp-server
+ 
+# Example of overriding settings on a per-user basis
+#Match User anoncvs
+#       X11Forwarding no
+#       AllowTcpForwarding no
+#       PermitTTY no
+#       ForceCommand cvs server
+ 
+# CLOUD_IMG: This file was created/modified by the Cloud Image build process
+ClientAliveInterval 120
+PermitRootLogin no
+PubkeyAuthentication yes
+```
+
+* Add this 
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/34f6cf93-29ae-4493-81e9-b63a801b2cf9)
+
+
+* Apply ssh_allowusers module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ``` and perform a test again 
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/cb99b4d4-de43-4f30-bee1-9679b1de47c2)
+
 
 #### db server
 
