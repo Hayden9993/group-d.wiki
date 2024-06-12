@@ -142,23 +142,13 @@ sudo touch init.pp
 class ssh_disable_password_auth (
   Boolean $disable_password_auth = true,
 ) {
-  package { 'nano':
-    ensure => installed,
-  }
-
-  service { 'ssh':
-    ensure => running,
-    enable => true,
-    require => Package['openssh-server'],
-  }
-
   $password_auth = if $disable_password_auth {
     'no'
   } else {
     'yes'
   }
 
-  augeas { 'disable_root_login':
+  augeas { 'disable_password_auth':
     context => '/files/etc/ssh/sshd_config',
     changes => [
       "set PasswordAuthentication ${password_auth}",
