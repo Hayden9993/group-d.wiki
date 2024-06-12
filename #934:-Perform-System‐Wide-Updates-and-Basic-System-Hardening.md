@@ -277,7 +277,7 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 
 ### Step 5 : Regularly monitor ssh logs
 
-* This step is already configured here: 
+* This step is already configured here: https://github.com/Hayden9993/group-d/wiki/%23930:-Create-a-Nagios-Check-to-Monitor-SSH-Logs
 
 
 ### Step 6: Applying UFW rules to limit ssh access
