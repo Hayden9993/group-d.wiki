@@ -196,7 +196,7 @@ sudo chmod 600 ~/.ssh/id_rsa
 sudo chmod 644 ~/.ssh/id_rsa.pub
 ```
 
-### Applying UFW rules to limit ssh access
+### Step 5: Applying UFW rules to limit ssh access
 
 #### db server
 
