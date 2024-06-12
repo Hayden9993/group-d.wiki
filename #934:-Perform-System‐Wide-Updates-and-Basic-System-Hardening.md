@@ -212,14 +212,11 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 
 ### Applying UFW rules to limit ssh access
 
-#### Management server
-
-```
-sudo ufw allow from gateway.ict.op.ac.nz to any port 22
-```
-
-#### Other servers
+#### app, backup and db servers
 
 ```
 sudo ufw allow from 20.37.209.12 to any port 22
+sudo ufw allow from 10.2.0.0/24 to any port 22
 ```
+  
+_ufw not applied to management server as we dont have access to gateway's external ip so cannot create a rule for it_
