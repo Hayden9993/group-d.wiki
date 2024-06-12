@@ -180,3 +180,5 @@ class ssh_disable_password_auth (
   }
 }
 ```
+
+* Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
