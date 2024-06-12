@@ -121,6 +121,85 @@ class ssh_disable_root_login (
 
 ### Step 3: Enable fail2ban
 
+#### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and files as shown in the screenshot below 
+```
+sudo mkdir fail2ban
+cd fail2ban
+sudo mkdir files
+sudo mkdir manifests
+sudo mkdir templates
+```
+
+![image](https://github.com/Hayden9993/group-d/assets/64877434/88fcc418-84c1-4cf1-a687-5fc6509d0b39)
+
+#### inside config.pp
+```
+class fail2ban::config {
+  file { '/etc/fail2ban/jail.local':
+    ensure  => 'file',
+    content => template('fail2ban/jail.local.erb'),
+    require => Package['fail2ban'],
+  }
+}
+```
+
+#### inside install.pp 
+```
+class fail2ban::install {
+  package { 'fail2ban':
+    ensure => 'present',
+  }
+}
+```
+
+#### inside service.pp
+```
+class fail2ban::service {
+  service { 'fail2ban':
+    ensure    => 'running',
+    enable    => true,
+    require   => [Package['fail2ban'], File['/etc/fail2ban/jail.local']],
+  }
+}
+```
+
+#### inside init.pp
+```
+class fail2ban {
+        include fail2ban::install
+        include fail2ban::config
+        include fail2ban::service
+}
+```
+
+#### inside templates/in jail.local.erb
+```
+[DEFAULT]
+bantime  = 600
+findtime  = 600
+maxretry = 5
+ignoreip = 127.0.0.1/8
+
+[sshd]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 5
+bantime  = 360
+```
+
+
+* Apply fail2ban module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ``` and perform a test again 
+```
+sudo /opt/puppetlabs/puppet/bin/puppet agent --test
+
+```
+![image (1)](https://github.com/Hayden9993/group-d/assets/64877434/9acccb8f-0d6f-4939-895f-f9b7545f6ac4)
+
+
+![image (2)](https://github.com/Hayden9993/group-d/assets/64877434/05e9a01e-3b53-4ec1-9fd6-069d38f9a37c)
+
 ### Step 4: Disable Password Authentication and Enable Public Key Authentication
 
 #### make new puppet module directory in mgmt server ```/etc/puppetlabs/code/modules``` and make new init.pp file in that directory
@@ -197,6 +276,8 @@ sudo chmod 644 ~/.ssh/id_rsa.pub
 ```
 
 ### Step 5 : Regularly monitor ssh logs
+
+* This step is already configured here: 
 
 
 ### Step 6: Applying UFW rules to limit ssh access
