@@ -88,10 +88,6 @@ sudo touch init.pp
 class ssh_disable_root_login (
   Boolean $disable_root_login = true,
 ) {
-  package { 'nano':
-    ensure => installed,
-  }
-
   service { 'ssh':
     ensure => running,
     enable => true,
