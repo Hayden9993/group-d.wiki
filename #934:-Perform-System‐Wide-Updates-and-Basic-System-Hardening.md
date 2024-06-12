@@ -182,3 +182,13 @@ class ssh_disable_password_auth (
 ```
 
 * Apply update_ssh module on all the servers inside ``` sudo vim /etc/puppetlabs/code/environments/production/manifests/site.pp ```
+
+### Generating keys
+
+#### smitht7 on gateway
+  
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDIlZYbrO/oeH74tP/bDgcn3cWgPWuXMCN7rQJgJR6WON4TxY/xZRQ110sz7dpdhLD/o5ddipaz8NycTDNtGpsYgSP25wcwfIPN3BEl4zF/ezhtEyDp8Z+s9VVzgNFhhUjJdduBTzABT03zTXBJHmBYOIa96H2AmVUFwz6+gwrTHA4ttyVyM4mIdwnOjxT7d8fqBBZ4QtFnpxpnSNGkbT5q/EumC2D1IPL1IoAhUnHfwIS3pX6N13hTlCN2skEfXCqrSG2PBHPRQJ6Ov49mVcMT4Alseb2oHJCxTtYfr9cK6e1QD2phvkL6cwHwJ0XkO/vmBNsceixhV849d4r+Tij6LuCJlB0u5NMblSedll5uGKzRrQd3/kwWupggCIiNLMboDih5JT7icM6POOO2/ry/7yVEBX5G8poAwyjcH7WfT8BepjA7TjxYpteBdmOTHT1mk4c9RjUvJfTBHXmPL1txNlcPi73RREJ+HExI2nPLKUfcdC2T2d06K3DsQgEfi+M= smitht7@fthictedge01
+```
+
+### Modifying allowed hosts
