@@ -209,3 +209,17 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDnRbke0uTcb30UjCXOxwaP8J6HXXjqlmk6/8Xdetwb
 sudo chmod 600 ~/.ssh/id_rsa
 sudo chmod 644 ~/.ssh/id_rsa.pub
 ```
+
+### Applying UFW rules to limit ssh access
+
+#### Management server
+
+```
+sudo ufw allow from gateway.ict.op.ac.nz to any port 22
+```
+
+#### Other servers
+
+```
+sudo ufw allow from 20.37.209.12 to any port 22
+```
