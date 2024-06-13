@@ -1,6 +1,6 @@
-##### *puppet modules are stored at ```/etc/puppetlabs/code/modules``` on the mgmt server*
+#### *puppet modules are stored at ```/etc/puppetlabs/code/modules``` on the mgmt server*
  
-##### *puppet environments are stored at ```/etc/puppetlabs/code/environments``` on the mgmt server*
+#### *puppet environments are stored at ```/etc/puppetlabs/code/environments``` on the mgmt server*
  
 # Puppet module layout 
  
