@@ -122,4 +122,21 @@ nagios_hostgroup {"Check-SSH-Logins":
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/9a607a6b-0403-4b56-8c89-41eaca7853c4)
 
+### Tools and Systems Used
+* Bash scripting
+* NRPE
+* Nagios
+* Puppet
 
+### Challenges Faced
+* Writing a reliable script to monitor SSH failed logins.
+* Configuring NRPE and Nagios to properly execute and display the check results.
+* Troubleshooting issues related to script execution and Nagios configuration.
+
+### Lessons Learned
+* The importance of monitoring SSH failed logins to enhance security.
+* How to use NRPE and Nagios for remote system monitoring.
+* The critical need for robust troubleshooting skills to resolve configuration issues.
+
+
+### Date resolved Jun 11 15:38:01 2024
