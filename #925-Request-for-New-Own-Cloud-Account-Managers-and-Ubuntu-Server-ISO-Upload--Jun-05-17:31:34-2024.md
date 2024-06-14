@@ -35,3 +35,18 @@ done
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/68dc8590-7f87-4f7b-b57c-2de3fe9fa466)
 
+
+### Tools and Systems Used
+* Bash scripting
+* OpenSSL for generating random passwords
+* Owncloud
+
+### Challenges Faced
+* Ensuring proper permissions and ownership for the script to access necessary directories.
+* Automating the creation of admin users and uploading files to their storage.
+
+### Lessons Learned
+* The importance of setting correct permissions and ownership for scripts to function properly.
+* How to automate user creation and file uploads using bash scripting and Owncloud commands.
+
+### Date resolved   Jun 05 18:30:24 2024
