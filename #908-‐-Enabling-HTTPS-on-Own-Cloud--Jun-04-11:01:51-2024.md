@@ -99,3 +99,20 @@ sudo systemctl reload apache2
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/182d4a4b-52c7-4800-acfe-0947e320586a)
 
+### Tools and Systems Used
+* Apache
+* OpenSSL
+* Puppet
+* Bash scripting
+
+### Challenges Faced
+* Generating and configuring SSL certificates correctly.
+* Ensuring proper redirection from HTTP to HTTPS.
+* Modifying the Puppet module to incorporate the new SSL configuration.
+
+### Lessons Learned
+* The importance of SSL for secure communications.
+* How to generate and configure SSL certificates using OpenSSL.
+* The role of Puppet in automating system configurations and managing infrastructure.
+ 
+
