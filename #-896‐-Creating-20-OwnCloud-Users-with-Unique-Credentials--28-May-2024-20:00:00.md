@@ -37,5 +37,18 @@ done
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/dc39aaa3-746a-4b94-b808-8fd4b4dd20ed)
 
 
+### Tools and Systems Used
+* Owncloud
+* Bash scripting
+* OpenSSL for generating random passwords
+* OCC command-line tool
+
+###  Challenges Faced
+* Ensuring the script properly handles the creation of usernames with leading zeros.
+* Automating the user creation process securely with randomly generated passwords.
+
+### Lessons Learned
+* Automating repetitive tasks can save significant time and reduce the risk of human error.
+* Proper scripting techniques and error handling are essential for creating reliable automation scripts.
 
 ### Date Resolved: 28 May 2024
