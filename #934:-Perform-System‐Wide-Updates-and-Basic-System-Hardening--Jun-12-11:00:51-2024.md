@@ -405,3 +405,20 @@ sudo ufw allow from 10.2.0.7
 ```
   
 _ufw not applied to management server as we dont have access to gateway's external ip so cannot create a rule for it_
+
+### Tools and Systems Used
+* Puppet for automation
+* UFW for firewall management
+* OpenSSL for generating keys
+
+### Challenges Faced
+* Configuring Puppet modules correctly to apply security settings across all servers.
+* Ensuring that all servers have the correct settings without causing access issues.
+
+### Lessons Learned
+* The importance of automating security measures using configuration management tools like Puppet.
+* How to secure SSH access by disabling root login, enabling public key authentication, and using UFW to restrict access.
+* Regularly monitoring and updating security settings to maintain a secure infrastructure.
+
+
+### Date resolved Jun 12 20:00:00 2024
