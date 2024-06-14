@@ -115,4 +115,4 @@ sudo systemctl reload apache2
 * How to generate and configure SSL certificates using OpenSSL.
 * The role of Puppet in automating system configurations and managing infrastructure.
  
-
+### Date resolved  Jun 05 11:32:38 2024
