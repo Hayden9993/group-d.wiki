@@ -74,3 +74,20 @@ nagios_service { "db_logfiles_check":
 ### Can now view the service on Nagios
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/f0dd7bc9-a79b-4cf0-9d8b-3a8b497ddd8c)
+
+
+### Tools and Systems Used
+* Bash scripting
+* NRPE
+* Nagios
+* Puppet
+
+### Challenges Faced
+* Writing a reliable script to monitor log files for specific patterns.
+* Configuring NRPE and Nagios to properly execute and display the check results.
+
+### Lessons Learned
+* The importance of monitoring log files for critical patterns to detect issues early.
+* How to use NRPE and Nagios for remote system monitoring.
+
+### Date resolved  Jun 05 13:28:55 2024
