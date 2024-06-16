@@ -5,10 +5,32 @@
 * Nagios Alert: Indicated that the service was in a critical state.
 * Login Page Status: The OwnCloud login page was not accessible
 
+### Event Summary
+The OwnCloud service experienced downtime due to multiple configuration and connectivity issues.
+
+### Status
+Resolved
+
+### Impact
+The downtime affected all users' ability to access the OwnCloud service, leading to significant service disruption.
+
+### Detection
+The issue was detected during regular monitoring and was confirmed by a Nagios alert and user reports.
+
+### Root Causes
+
+* Inactive firewall.
+* Syntax error in the OwnCloud configuration file.
+* Excessive database connections due to a spam bot.
+
+### Trigger:
+The immediate trigger was a combination of firewall inactivity and configuration errors.
 
 ![image (3)](https://github.com/Hayden9993/group-d/assets/64877434/54f67560-37b5-49b3-8040-713c1e9fcede)
 
 ![image (4)](https://github.com/Hayden9993/group-d/assets/64877434/33f2fac6-51cd-4fd3-85f7-f69272b6c218)
+
+# Resolution Steps 
 
 ### Unable to access the Owncloud server
   
@@ -190,7 +212,41 @@ _This issue has been resolved by the manager and now we are able login to Ownclo
 
 ![image](https://github.com/Hayden9993/group-d/assets/64877434/68beb622-e047-41d4-8ff9-0e62187bb4b1)
 
+### Tools and Systems Used:
+
+* Nagios: For monitoring service status.
+* Bash Scripting: To identify and correct configuration issues.
+* Linux Commands: du, grep, rm, kill, ps, ping.
+* UFW: For managing firewall rules.
+* MariaDB: For database management.
+
+### Correspondence with Affected Parties:
+
+* Communicated with the manager via Teams and Slack.
+* Updated the status in the project documentation.
+
+### Timeline:
+
+* June 3, 2024, 2:05 PM: Issue discovered during monitoring.
+* June 4, 2024, 9:05 AM: Manager's notification received.
+* June 4, 2024, 10:00 AM: Configuration errors corrected.
+* June 4, 2024, 12:00 PM: Firewall and database issues resolved.
+* June 4, 2024, 2:00 PM: Service fully restored.
+
+### Lessons Learned:
+
+* Regular firewall status checks are necessary.
+* Configuration files should be regularly reviewed for errors.
+* Implement measures to prevent excessive database connections.
+
+### Action Items:
+
+* Implement regular firewall and configuration reviews.
+* Enhance monitoring to detect and prevent excessive database connections.
+* Ensure detailed documentation and communication channels are maintained.
 
 
+### Date Resolved
+June 4, 2024
 
 
