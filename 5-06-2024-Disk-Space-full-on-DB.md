@@ -1,6 +1,24 @@
 ## Event Summary:
 The database server's disk space was critically full, which impacted the performance and availability of the database services.
 
+###  Date Discovered:
+June 5, 2024
+
+### Impact:
+The downtime affected all users' ability to access the OwnCloud service, leading to significant service disruption.
+
+### Detection:
+The issue was detected during regular monitoring and was confirmed by a Nagios alert and user reports.
+
+### Root Causes:
+
+Inactive firewall.
+Syntax error in the OwnCloud configuration file.
+Excessive database connections due to a spam bot.
+
+### Trigger:
+The immediate trigger was a combination of firewall inactivity and configuration errors.
+
 
 ### Noticed at 11:36 that the disk space was Critical via nagios 
   
@@ -90,4 +108,8 @@ That seems to have worked and no more filldisks are being made
 * Regular monitoring and proactive management of disk space are essential.
 * Understanding and tracing processes to their root cause is crucial in resolving persistent issues.
 * Effective communication and documentation help in managing and resolving issues efficiently.
+
+### Date Resolved:
+June 5, 2024
+
   
