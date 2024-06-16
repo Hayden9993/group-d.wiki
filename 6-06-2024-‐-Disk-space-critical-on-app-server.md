@@ -1,3 +1,28 @@
+### Event Summary:
+The app server's disk space was critically low due to unnecessary 'filldisk' files and large Ubuntu install files. This impacted the server's performance and availability.
+
+### Date Discovered:
+June 6, 2024
+
+### Status:
+Resolved
+
+### Impact:
+The critical disk space issue caused performance degradation and risked service interruption for applications running on the app server.
+
+### Detection:
+The issue was detected via Nagios alert indicating critical disk space status.
+
+### Root Causes:
+
+Unnecessary 'filldisk' files in the /var/tmp directory.
+Large Ubuntu install files within the OwnCloud account manager's data file.
+
+### Trigger:
+The immediate trigger for the disk space issue was the continuous creation of 'filldisk' files by a script running the dd command.
+
+# Resolution Steps
+
 #### After a quick look found a filldisk file on the /var/tmp directory
 
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/c9afe4a6-a5ca-4ae1-9f66-87088eb01e15)
@@ -24,3 +49,6 @@
 * Understanding and tracing processes to their root cause is crucial in resolving persistent issues.
 * Effective communication and documentation help in managing and resolving issues efficiently.
 * It is important to review and manage large files within system directories to prevent future issues.
+
+### Date Resolved:
+June 6, 2024
