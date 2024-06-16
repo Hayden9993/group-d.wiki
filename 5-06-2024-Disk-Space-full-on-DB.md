@@ -51,4 +51,21 @@ This did not change anything. Another interesting thing about the dd and su proc
   
 That seems to have worked and no more filldisks are being made
 
+
+### Tools and Systems Used
+
+* Nagios: For monitoring disk space.
+* Bash Scripting: To identify and remove unnecessary files.
+* Linux Commands: du, grep, rm, kill, ps, etc.
+
+### Challenges Faced
+
+* Identifying the exact process generating unnecessary files.
+* Ensuring that the removal of files did not affect the system's critical functions.
+
+### Lessons Learned
+
+* Regular monitoring and proactive management of disk space are essential.
+* Understanding and tracing processes to their root cause is crucial in resolving persistent issues.
+* Effective communication and documentation help in managing and resolving issues efficiently.
   
