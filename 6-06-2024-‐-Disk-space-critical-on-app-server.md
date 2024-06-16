@@ -63,5 +63,11 @@ The immediate trigger for the disk space issue was the continuous creation of 'f
 * Effective communication and documentation help in managing and resolving issues efficiently.
 * It is important to review and manage large files within system directories to prevent future issues.
 
+### Action Items
+
+* Implement regular disk space monitoring and cleanup procedures.
+* Review and update scripts running on the server to prevent similar issues.
+* Ensure detailed documentation and communication channels are maintained.
+
 ### Date Resolved:
 June 6, 2024
