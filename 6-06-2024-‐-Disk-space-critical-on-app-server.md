@@ -37,6 +37,19 @@ The immediate trigger for the disk space issue was the continuous creation of 'f
 * Bash Scripting: To identify and remove unnecessary files.
 * Linux Commands: du, grep, rm, kill, ps, etc.
 
+### Correspondence with Affected Parties
+
+* Communicated the issue and resolution steps with the manager via Teams.
+* Updated the status in the project documentation.
+
+### Timeline
+
+* 9:00 AM: Disk space issue detected via Nagios.
+* 9:30 AM: Identified 'filldisk' files in /var/tmp directory.
+* 10:00 AM: Identified large Ubuntu install files in OwnCloud account manager's data file.
+* 10:30 AM: Removed unnecessary 'filldisk' files.
+* 11:00 AM: Verified resolution and updated documentation.
+
 ### Challenges Faced
 
 * Identifying the exact process generating unnecessary files.
