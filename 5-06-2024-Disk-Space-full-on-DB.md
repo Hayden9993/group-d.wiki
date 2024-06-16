@@ -22,6 +22,7 @@ Excessive database connections due to a spam bot.
 ### Trigger:
 The immediate trigger was a combination of firewall inactivity and configuration errors.
 
+# Resolution Steps
 
 ### Noticed at 11:36 that the disk space was Critical via nagios 
   
