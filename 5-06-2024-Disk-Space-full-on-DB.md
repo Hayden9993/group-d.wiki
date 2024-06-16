@@ -7,17 +7,17 @@ June 5, 2024
 ### Status
 Resolved
 
-### Impact:
+### Impact
 The downtime affected all users' ability to access the OwnCloud service, leading to significant service disruption.
 
-### Detection:
+### Detection
 The issue was detected during regular monitoring and was confirmed by a Nagios alert and user reports.
 
-### Root Causes:
+### Root Causes
 
-Inactive firewall.
-Syntax error in the OwnCloud configuration file.
-Excessive database connections due to a spam bot.
+* Inactive firewall.
+* Syntax error in the OwnCloud configuration file.
+* Excessive database connections due to a spam bot.
 
 ### Trigger:
 The immediate trigger was a combination of firewall inactivity and configuration errors.
@@ -82,13 +82,13 @@ That seems to have worked and no more filldisks are being made
 * Communicated the issue and resolution steps with the manager via Teams.
 * Updated the status in the project documentation.
 
-### Timeline:
+### Timeline
 
-11:36 AM: Disk space issue detected via Nagios.
-12:00 PM: Identified large files in the /root directory.
-12:30 PM: Removed unnecessary files.
-1:00 PM: Identified and killed the culprit process.
-1:30 PM: Verified resolution and updated documentation.
+* 11:36 AM: Disk space issue detected via Nagios.
+* 12:00 PM: Identified large files in the /root directory.
+* 12:30 PM: Removed unnecessary files.
+* 1:00 PM: Identified and killed the culprit process.
+* 1:30 PM: Verified resolution and updated documentation.
 
 ### Action Items
 
