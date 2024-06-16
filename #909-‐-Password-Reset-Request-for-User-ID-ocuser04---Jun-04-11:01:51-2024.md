@@ -4,4 +4,7 @@ Due to our loss of the database with all existing users we regenerated a new set
 ### Tools and Systems Used
 * Bash scripting
 
+### Lessons Learned
+The critical need for robust security measures to protect against attacks and the importance of having a recovery plan in place.
+
 ### date resolved Jun 05 11:32:38 2024
