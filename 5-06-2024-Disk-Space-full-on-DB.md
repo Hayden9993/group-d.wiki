@@ -1,3 +1,7 @@
+## Event Summary:
+The database server's disk space was critically full, which impacted the performance and availability of the database services.
+
+
 ### Noticed at 11:36 that the disk space was Critical via nagios 
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/a8d46d2b-901d-4862-aa84-690d483a3c2a)
@@ -51,6 +55,24 @@ This did not change anything. Another interesting thing about the dd and su proc
   
 That seems to have worked and no more filldisks are being made
 
+### Correspondence with Affected Parties:
+
+* Communicated the issue and resolution steps with the manager via Teams.
+* Updated the status in the project documentation.
+
+### Timeline:
+
+11:36 AM: Disk space issue detected via Nagios.
+12:00 PM: Identified large files in the /root directory.
+12:30 PM: Removed unnecessary files.
+1:00 PM: Identified and killed the culprit process.
+1:30 PM: Verified resolution and updated documentation.
+
+### Action Items
+
+* Implement regular disk space monitoring and cleanup procedures.
+* Review and update scripts running on the server to prevent similar issues.
+* Ensure detailed documentation and communication channels are maintained.
 
 ### Tools and Systems Used
 
