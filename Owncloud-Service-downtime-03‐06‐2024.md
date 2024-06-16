@@ -5,6 +5,11 @@
 * Nagios Alert: Indicated that the service was in a critical state.
 * Login Page Status: The OwnCloud login page was not accessible
 
+
+![image (3)](https://github.com/Hayden9993/group-d/assets/64877434/54f67560-37b5-49b3-8040-713c1e9fcede)
+
+![image (4)](https://github.com/Hayden9993/group-d/assets/64877434/33f2fac6-51cd-4fd3-85f7-f69272b6c218)
+
 ### Unable to access the Owncloud server
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/60005065-31c9-4041-aa0f-b882e1ac03bc)
