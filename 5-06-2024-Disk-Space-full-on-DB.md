@@ -4,6 +4,9 @@ The database server's disk space was critically full, which impacted the perform
 ###  Date Discovered:
 June 5, 2024
 
+### Status
+Resolved
+
 ### Impact:
 The downtime affected all users' ability to access the OwnCloud service, leading to significant service disruption.
 
