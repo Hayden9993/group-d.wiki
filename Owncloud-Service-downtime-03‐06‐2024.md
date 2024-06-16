@@ -1,3 +1,10 @@
+### Initial Observation:
+
+* Time Noticed: Early morning, 04-06-2024
+* Manager's Message: "Please attend to your OwnCloud service asap"
+* Nagios Alert: Indicated that the service was in a critical state.
+* Login Page Status: The OwnCloud login page was not accessible
+
 ### Unable to access the Owncloud server
   
 ![image](https://github.com/Hayden9993/group-d/assets/125922692/60005065-31c9-4041-aa0f-b882e1ac03bc)
