@@ -227,11 +227,11 @@ _This issue has been resolved by the manager and now we are able login to Ownclo
 
 ### Timeline:
 
-* June 3, 2024, 2:05 PM: Issue discovered during monitoring.
+* June 3, 2024, 2:05 PM: Issue discovered during monitoring and did troubleshooting. 
 * June 4, 2024, 9:05 AM: Manager's notification received.
 * June 4, 2024, 10:00 AM: Configuration errors corrected.
 * June 4, 2024, 12:00 PM: Firewall and database issues resolved.
-* June 4, 2024, 2:00 PM: Service fully restored.
+* June 4, 2024, 12:12 AM: Service fully restored.
 
 ### Lessons Learned:
 
@@ -247,6 +247,6 @@ _This issue has been resolved by the manager and now we are able login to Ownclo
 
 
 ### Date Resolved
-June 4, 2024
+June 5, 2024
 
 
